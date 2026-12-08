@@ -1,0 +1,20 @@
+{
+  "categorias": ["web-mobile-e-software"],
+  "paginas_por_categoria": 5,
+  "max_propostas": 60,
+  "horas_exclusivo": 24,
+  "janela_liberado_horas": 6,
+  "avisar_quando_publicar": true,
+  "palavras_chave": [
+    "bot", "discord", "automa", "python", "script", "robô", "robo", "scraping", "raspagem",
+    "integra", "api", "webhook", "whatsapp", "crm", "sistema web", "painel", "dashboard",
+    "site", "landing", "página", "pagina", "react", "next", "typescript", "fastapi",
+    "suporte", "obs", "configuração", "configuracao", "formatação", "rede", "servidor",
+    "planilha", "relatório", "relatorio", "sql", "postgres", "banco de dados"
+  ],
+  "palavras_bloqueadas": [
+    "aposta", "bet", "cassino", "opções binárias", "opcoes binarias", "trade", "forex",
+    "adulto", "+18", "iptv", "cheat", "hack", "crack", "eproc", "pje",
+    "flutter", "flutterflow", "swift", "ios", "unity", "godot", "shopify", "wordpress"
+  ]
+}
