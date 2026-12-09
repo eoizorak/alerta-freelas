@@ -1,1 +1,249 @@
-{}
+{
+ "803211": {
+  "publicado_ms": 1796447807000,
+  "titulo": "Desenvolvimento de sistemas exclusivos em Lua, SQL e CEF para MTA:SA"
+ },
+ "803214": {
+  "filtrado": "85 propostas",
+  "publicado_ms": 1796451970000,
+  "titulo": "Redesign UX/UI de aplicativo de gestão financeira"
+ },
+ "803227": {
+  "filtrado": "147 propostas",
+  "publicado_ms": 1796470734000,
+  "titulo": "Desenvolvimento de MVP de assistente familiar por voz em PWA"
+ },
+ "803231": {
+  "filtrado": "256 propostas",
+  "publicado_ms": 1796478746000,
+  "titulo": "Ajuste de responsividade (HTML) para celular em página do Google Sites"
+ },
+ "803265": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1796483986000,
+  "titulo": "Sistema de Duplo Green - arbitragem esportiva"
+ },
+ "803266": {
+  "filtrado": "145 propostas",
+  "publicado_ms": 1796484195000,
+  "titulo": "Automação de Facebook e WhatsApp com IA"
+ },
+ "803267": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1796486470000,
+  "titulo": "Aplicativo estilo Elemidia para exibir anúncios em telas"
+ },
+ "803277": {
+  "filtrado": "bloqueado por 'wordpress'",
+  "publicado_ms": 1796489946000,
+  "titulo": "Reorganização de site multilíngue em WordPress e Elementor"
+ },
+ "803282": {
+  "filtrado": "115 propostas",
+  "publicado_ms": 1796499121000,
+  "titulo": "Desenvolvimento de ferramenta para análise de seguidores do Instagram"
+ },
+ "803300": {
+  "filtrado": "66 propostas",
+  "publicado_ms": 1796499307000,
+  "titulo": "Correções em bot de arbitragem cripto"
+ },
+ "803318": {
+  "publicado_ms": 1796507116000,
+  "titulo": "Integração de jogos com a Deriv e outras corretoras"
+ },
+ "803332": {
+  "filtrado": "122 propostas",
+  "publicado_ms": 1796514651000,
+  "titulo": "Finalizar aplicativo, corrigir bugs e atrasos e fazer integrações"
+ },
+ "803359": {
+  "filtrado": "209 propostas",
+  "publicado_ms": 1796552712000,
+  "titulo": "Desenvolvimento de robô em n8n e IA para monitorar preços via WhatsApp"
+ },
+ "803376": {
+  "filtrado": "215 propostas",
+  "publicado_ms": 1796564387000,
+  "titulo": "Construção de atendimento e reservas no WhatsApp com n8n e Supabase"
+ },
+ "803385": {
+  "filtrado": "bloqueado por 'ios'",
+  "publicado_ms": 1796569627000,
+  "titulo": "Revisão e auditoria de banco de dados Supabase para plataforma White Label"
+ },
+ "803409": {
+  "filtrado": "268 propostas",
+  "publicado_ms": 1796580494000,
+  "titulo": "Criação de site para rede de estúdios"
+ },
+ "803432": {
+  "filtrado": "163 propostas",
+  "publicado_ms": 1796596000000,
+  "titulo": "Estruturar o site da loja e comprar domínio"
+ },
+ "803450": {
+  "filtrado": "94 propostas",
+  "publicado_ms": 1796604498000,
+  "titulo": "Criação e configuração de loja na Shopee"
+ },
+ "803486": {
+  "filtrado": "228 propostas",
+  "publicado_ms": 1796610628000,
+  "titulo": "Desenvolvimento de plataforma SaaS de cardápio digital e gestão de pedidos"
+ },
+ "803489": {
+  "filtrado": "bloqueado por 'opções binárias'",
+  "publicado_ms": 1796611603000,
+  "titulo": "Robô de automação para opções binárias com Lua e fractal de 3 velas"
+ },
+ "803501": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1796628347000,
+  "titulo": "Criação de app para anexar e filtrar arquivos"
+ },
+ "803514": {
+  "filtrado": "bloqueado por 'adulto'",
+  "publicado_ms": 1796644093000,
+  "titulo": "Desenvolvimento de plataforma de literatura e entretenimento adulto (18+)"
+ },
+ "803520": {
+  "filtrado": "337 propostas",
+  "publicado_ms": 1796646194000,
+  "titulo": "Criação de site para clínica"
+ },
+ "803521": {
+  "filtrado": "118 propostas",
+  "publicado_ms": 1796644851000,
+  "titulo": "Testes de QA e UX em software de CRM com IA antes do lançamento"
+ },
+ "803527": {
+  "filtrado": "bloqueado por 'eproc'",
+  "publicado_ms": 1796648290000,
+  "titulo": "Desenvolvimento de robô/API para consulta processual no EPROC TJMS"
+ },
+ "803550": {
+  "filtrado": "bloqueado por 'shopify'",
+  "publicado_ms": 1796653627000,
+  "titulo": "Configuração de loja Shopify para dropshipping em Portugal e Espanha"
+ },
+ "803576": {
+  "filtrado": "119 propostas",
+  "publicado_ms": 1796657582000,
+  "titulo": "Desenvolvimento de bot personalizado para Discord"
+ },
+ "803649": {
+  "filtrado": "183 propostas",
+  "publicado_ms": 1796671561000,
+  "titulo": "Desenvolvimento de sistema de integração ERP Macle + Tray via API"
+ },
+ "803655": {
+  "publicado_ms": 1796671886000,
+  "titulo": "Configuração do OBS Studio para videoaulas e lives no YouTube"
+ },
+ "803689": {
+  "filtrado": "288 propostas",
+  "publicado_ms": 1796682263000,
+  "titulo": "Criação de landing page para nutricionista"
+ },
+ "803720": {
+  "filtrado": "61 propostas",
+  "publicado_ms": 1796691543000,
+  "titulo": "Marketplace social para vídeos de stories"
+ },
+ "803736": {
+  "filtrado": "bloqueado por 'godot'",
+  "publicado_ms": 1796694330000,
+  "titulo": "Adicionar quatro motos ao jogo em Godot 4.8"
+ },
+ "803774": {
+  "filtrado": "139 propostas",
+  "publicado_ms": 1796723404000,
+  "titulo": "Sistema de gestão transparente para condomínio"
+ },
+ "803785": {
+  "avisou_liberou": true,
+  "publicado_ms": 1796730587000,
+  "titulo": "Cadastrar várias lojas de marketplace no Upsaller"
+ },
+ "803805": {
+  "avisou_novo": true,
+  "publicado_ms": 1796733546000,
+  "titulo": "Criação e otimização de sites"
+ },
+ "803821": {
+  "filtrado": "bloqueado por 'flutterflow'",
+  "publicado_ms": 1796739105000,
+  "titulo": "Desenvolvimento de app de compra e venda de café com FlutterFlow e Supabase"
+ },
+ "803822": {
+  "filtrado": "76 propostas",
+  "publicado_ms": 1796739102000,
+  "titulo": "Robô RPA Integra+ integrado diretamento ao banco de dados"
+ },
+ "803838": {
+  "filtrado": "bloqueado por 'wordpress'",
+  "publicado_ms": 1796741876000,
+  "titulo": "Criação de landing page para advogado"
+ },
+ "803840": {
+  "filtrado": "178 propostas",
+  "publicado_ms": 1796741912000,
+  "titulo": "Criação de landing page para apresentação profissional e agendamento"
+ },
+ "803845": {
+  "filtrado": "95 propostas",
+  "publicado_ms": 1796743615000,
+  "titulo": "Desenvolvimento de web app (PWA) para geração de vídeos com IA via fal.ai"
+ },
+ "803878": {
+  "filtrado": "112 propostas",
+  "publicado_ms": 1796752234000,
+  "titulo": "Manutenção de assistente virtual de advocacia e criação de páginas e rotas"
+ },
+ "803881": {
+  "filtrado": "97 propostas",
+  "publicado_ms": 1796752526000,
+  "titulo": "Web app (PWA) com login e assinatura mensal para motoristas de aplicativo"
+ },
+ "803882": {
+  "avisou_novo": true,
+  "publicado_ms": 1796753791000,
+  "titulo": "Empacotamento e publicação de aplicativo na Play Store"
+ },
+ "803886": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1796753568000,
+  "titulo": "Sistema de Duplo Green para arbitragem esportiva"
+ },
+ "803888": {
+  "filtrado": "bloqueado por 'iptv'",
+  "publicado_ms": 1796753735000,
+  "titulo": "Criação de aplicativo IPTV para Roku"
+ },
+ "803923": {
+  "filtrado": "111 propostas",
+  "publicado_ms": 1796761416000,
+  "titulo": "Sistema de gestão escolar"
+ },
+ "803930": {
+  "filtrado": "74 propostas",
+  "publicado_ms": 1796764176000,
+  "titulo": "Criação de site comercial no Wix"
+ },
+ "803951": {
+  "filtrado": "121 propostas",
+  "publicado_ms": 1796769157000,
+  "titulo": "Site para vender aulas de reforço escolar"
+ },
+ "803952": {
+  "filtrado": "72 propostas",
+  "publicado_ms": 1796770472000,
+  "titulo": "Desenvolvimento de sistema com inteligência artificial para precificação"
+ },
+ "804005": {
+  "avisou_novo": true,
+  "publicado_ms": 1796784072000,
+  "titulo": "Integração de APIs de marketing, redes sociais e IA"
+ }
+}
