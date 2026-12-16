@@ -1,14 +1,4 @@
 {
- "803359": {
-  "filtrado": "232 propostas",
-  "publicado_ms": 1796552712000,
-  "titulo": "Desenvolvimento de robô em n8n e IA para monitorar preços via WhatsApp"
- },
- "803376": {
-  "filtrado": "238 propostas",
-  "publicado_ms": 1796564387000,
-  "titulo": "Construção de atendimento e reservas no WhatsApp com n8n e Supabase"
- },
  "803385": {
   "filtrado": "bloqueado por 'ios'",
   "publicado_ms": 1796569627000,
@@ -398,27 +388,27 @@
   "titulo": "Portal imobiliário com mapa, leads, assinatura e chat para corretores"
  },
  "804657": {
-  "filtrado": "173 propostas",
+  "filtrado": "174 propostas",
   "publicado_ms": 1797013432000,
   "titulo": "Sistema de venda de ingressos"
  },
  "804659": {
-  "filtrado": "229 propostas",
+  "filtrado": "232 propostas",
   "publicado_ms": 1797013611000,
   "titulo": "Plataforma de cardápio digital para múltiplos estabelecimentos"
  },
  "804660": {
-  "filtrado": "186 propostas",
+  "filtrado": "188 propostas",
   "publicado_ms": 1797013801000,
   "titulo": "Sistema completo de fretes e mudanças"
  },
  "804682": {
-  "filtrado": "377 propostas",
+  "filtrado": "385 propostas",
   "publicado_ms": 1797017843000,
   "titulo": "Criação de site profissional para serviços de saúde"
  },
  "804690": {
-  "filtrado": "233 propostas",
+  "filtrado": "236 propostas",
   "publicado_ms": 1797020227000,
   "titulo": "Estruturar e alimentar site"
  },
@@ -451,7 +441,7 @@
   "titulo": "Robô de automação de sinais"
  },
  "804768": {
-  "filtrado": "148 propostas",
+  "filtrado": "149 propostas",
   "publicado_ms": 1797062935000,
   "titulo": "Desenvolvimento de sistema de captação e automação de audiência digital"
  },
@@ -488,22 +478,22 @@
   "titulo": "Montar loja em marketplaces com CNPJ e configurações fiscais"
  },
  "804954": {
-  "filtrado": "375 propostas",
+  "filtrado": "388 propostas",
   "publicado_ms": 1797179646000,
   "titulo": "Sistema web para controle de pedidos e estoque de pequena loja"
  },
  "804955": {
-  "filtrado": "260 propostas",
+  "filtrado": "263 propostas",
   "publicado_ms": 1797179650000,
   "titulo": "Plataforma web de agendamento e gestão para rede de clínicas"
  },
  "804956": {
-  "filtrado": "345 propostas",
+  "filtrado": "356 propostas",
   "publicado_ms": 1797179654000,
   "titulo": "Site institucional com blog e painel para editar conteúdo"
  },
  "804969": {
-  "filtrado": "174 propostas",
+  "filtrado": "177 propostas",
   "publicado_ms": 1797187817000,
   "titulo": "Desenvolvedor full stack para pré-operação, implantação e pós-operação"
  },
@@ -524,7 +514,7 @@
  },
  "805009": {
   "avisou_novo": true,
-  "filtrado": "86 propostas",
+  "filtrado": "91 propostas",
   "publicado_ms": 1797208067000,
   "titulo": "Interface de aplicativo e vídeo animado de apresentação do app"
  },
@@ -544,7 +534,7 @@
   "titulo": "Jogos digitais de Truco, Uno, dominó e tabuleiro"
  },
  "805029": {
-  "filtrado": "188 propostas",
+  "filtrado": "197 propostas",
   "publicado_ms": 1797215877000,
   "titulo": "Finalizar conexão de agente de IA no n8n + Kapso (WhatsApp Coexistência)"
  },
@@ -569,22 +559,22 @@
   "titulo": "Criação de site institucional profissional, responsivo e editável"
  },
  "805195": {
-  "filtrado": "149 propostas",
+  "filtrado": "161 propostas",
   "publicado_ms": 1797273982000,
   "titulo": "Atualização do sistema de atendimento automático com IA"
  },
  "805210": {
-  "filtrado": "182 propostas",
+  "filtrado": "199 propostas",
   "publicado_ms": 1797278387000,
   "titulo": "Revisão de código Python e suporte técnico"
  },
  "805226": {
-  "filtrado": "126 propostas",
+  "filtrado": "132 propostas",
   "publicado_ms": 1797282434000,
   "titulo": "MVP de marketplace de limpeza (app/web + split) por etapas"
  },
  "805257": {
-  "filtrado": "273 propostas",
+  "filtrado": "348 propostas",
   "publicado_ms": 1797290313000,
   "titulo": "Criação de site institucional One Page responsivo para pequeno negócio"
  },
@@ -600,37 +590,38 @@
   "titulo": "Desenvolvimento de monitor de odds esportivas e surebet"
  },
  "805308": {
-  "filtrado": "129 propostas",
+  "filtrado": "184 propostas",
   "publicado_ms": 1797332619000,
   "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
  },
  "805314": {
-  "filtrado": "70 propostas",
+  "filtrado": "102 propostas",
   "publicado_ms": 1797332843000,
   "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
  },
  "805333": {
-  "filtrado": "125 propostas",
+  "filtrado": "169 propostas",
   "publicado_ms": 1797320879000,
   "titulo": "Finalização e configuração de site desenvolvido com Claude AI"
  },
  "805357": {
   "avisou_novo": true,
+  "filtrado": "71 propostas",
   "publicado_ms": 1797335613000,
   "titulo": "Serviço de backup do WhatsApp por QR code"
  },
  "805359": {
-  "filtrado": "148 propostas",
+  "filtrado": "188 propostas",
   "publicado_ms": 1797335658000,
   "titulo": "Desenvolvimento de website com SEO profissional"
  },
  "805374": {
-  "filtrado": "131 propostas",
+  "filtrado": "174 propostas",
   "publicado_ms": 1797340194000,
   "titulo": "Construção de um blog de viagens e excursões"
  },
  "805413": {
-  "filtrado": "99 propostas",
+  "filtrado": "106 propostas",
   "publicado_ms": 1797347728000,
   "titulo": "Desenvolvimento de agente de IA para atendimento e vendas via WhatsApp"
  },
@@ -640,7 +631,7 @@
   "titulo": "App Android e iOS com assinaturas e painel administrativo"
  },
  "805439": {
-  "filtrado": "89 propostas",
+  "filtrado": "98 propostas",
   "publicado_ms": 1797355858000,
   "titulo": "Desenvolvimento de plataforma própria de automação e agendamento de posts"
  },
@@ -671,11 +662,13 @@
  },
  "805540": {
   "avisou_novo": true,
+  "filtrado": "74 propostas",
   "publicado_ms": 1797378001000,
   "titulo": "Instalar sistema Node.js em VPS"
  },
  "805563": {
   "avisou_novo": true,
+  "filtrado": "80 propostas",
   "publicado_ms": 1797388204000,
   "titulo": "Designer para criar layout de página de vendas de suplemento (1 produto)"
  },
@@ -683,5 +676,30 @@
   "avisou_novo": true,
   "publicado_ms": 1797389858000,
   "titulo": "Desenvolvimento de servidor completo de MTA (GTA San Andreas Online)"
+ },
+ "805581": {
+  "filtrado": "91 propostas",
+  "publicado_ms": 1797420323000,
+  "titulo": "Automatizar o resgate da variável token após o login"
+ },
+ "805603": {
+  "filtrado": "89 propostas",
+  "publicado_ms": 1797420936000,
+  "titulo": "Desenvolvimento de SaaS de criação de sites com IA e prospecção de leads"
+ },
+ "805605": {
+  "avisou_novo": true,
+  "publicado_ms": 1797422100000,
+  "titulo": "Suporte para configuração ONU GPON TPLink XZ000-G7"
+ },
+ "805613": {
+  "avisou_novo": true,
+  "publicado_ms": 1797425837000,
+  "titulo": "Consultoria em segurança cibernética, infraestrutura cloud e streaming"
+ },
+ "805627": {
+  "avisou_novo": true,
+  "publicado_ms": 1797429526000,
+  "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
  }
 }
