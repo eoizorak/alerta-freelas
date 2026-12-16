@@ -1,53 +1,4 @@
 {
- "803227": {
-  "filtrado": "147 propostas",
-  "publicado_ms": 1796470734000,
-  "titulo": "Desenvolvimento de MVP de assistente familiar por voz em PWA"
- },
- "803231": {
-  "filtrado": "256 propostas",
-  "publicado_ms": 1796478746000,
-  "titulo": "Ajuste de responsividade (HTML) para celular em página do Google Sites"
- },
- "803265": {
-  "filtrado": "sem palavra-chave",
-  "publicado_ms": 1796483986000,
-  "titulo": "Sistema de Duplo Green - arbitragem esportiva"
- },
- "803266": {
-  "filtrado": "145 propostas",
-  "publicado_ms": 1796484195000,
-  "titulo": "Automação de Facebook e WhatsApp com IA"
- },
- "803267": {
-  "filtrado": "sem palavra-chave",
-  "publicado_ms": 1796486470000,
-  "titulo": "Aplicativo estilo Elemidia para exibir anúncios em telas"
- },
- "803277": {
-  "filtrado": "bloqueado por 'wordpress'",
-  "publicado_ms": 1796489946000,
-  "titulo": "Reorganização de site multilíngue em WordPress e Elementor"
- },
- "803282": {
-  "filtrado": "115 propostas",
-  "publicado_ms": 1796499121000,
-  "titulo": "Desenvolvimento de ferramenta para análise de seguidores do Instagram"
- },
- "803300": {
-  "filtrado": "66 propostas",
-  "publicado_ms": 1796499307000,
-  "titulo": "Correções em bot de arbitragem cripto"
- },
- "803318": {
-  "publicado_ms": 1796507116000,
-  "titulo": "Integração de jogos com a Deriv e outras corretoras"
- },
- "803332": {
-  "filtrado": "122 propostas",
-  "publicado_ms": 1796514651000,
-  "titulo": "Finalizar aplicativo, corrigir bugs e atrasos e fazer integrações"
- },
  "803359": {
   "filtrado": "232 propostas",
   "publicado_ms": 1796552712000,
@@ -422,7 +373,7 @@
   "titulo": "Desenvolvimento de sistema de gestão para comércio e assistência técnica"
  },
  "804575": {
-  "filtrado": "220 propostas",
+  "filtrado": "234 propostas",
   "publicado_ms": 1796989737000,
   "titulo": "Site comparador de preços de materiais odontológicos"
  },
@@ -432,7 +383,7 @@
   "titulo": "Automação de cotação de autopeças via WhatsApp com IA e n8n"
  },
  "804633": {
-  "filtrado": "227 propostas",
+  "filtrado": "243 propostas",
   "publicado_ms": 1797006273000,
   "titulo": "Automação de envio de boletos via WhatsApp para carteira"
  },
@@ -442,32 +393,32 @@
   "titulo": "Site de arquitetura de interiores com portfólio interativo"
  },
  "804656": {
-  "filtrado": "176 propostas",
+  "filtrado": "193 propostas",
   "publicado_ms": 1797013304000,
   "titulo": "Portal imobiliário com mapa, leads, assinatura e chat para corretores"
  },
  "804657": {
-  "filtrado": "162 propostas",
+  "filtrado": "173 propostas",
   "publicado_ms": 1797013432000,
   "titulo": "Sistema de venda de ingressos"
  },
  "804659": {
-  "filtrado": "215 propostas",
+  "filtrado": "229 propostas",
   "publicado_ms": 1797013611000,
   "titulo": "Plataforma de cardápio digital para múltiplos estabelecimentos"
  },
  "804660": {
-  "filtrado": "176 propostas",
+  "filtrado": "186 propostas",
   "publicado_ms": 1797013801000,
   "titulo": "Sistema completo de fretes e mudanças"
  },
  "804682": {
-  "filtrado": "350 propostas",
+  "filtrado": "377 propostas",
   "publicado_ms": 1797017843000,
   "titulo": "Criação de site profissional para serviços de saúde"
  },
  "804690": {
-  "filtrado": "214 propostas",
+  "filtrado": "233 propostas",
   "publicado_ms": 1797020227000,
   "titulo": "Estruturar e alimentar site"
  },
@@ -489,7 +440,7 @@
  "804731": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "69 propostas",
+  "filtrado": "75 propostas",
   "publicado_ms": 1797036130000,
   "titulo": "Automação predial com Home Assistant"
  },
@@ -500,7 +451,7 @@
   "titulo": "Robô de automação de sinais"
  },
  "804768": {
-  "filtrado": "140 propostas",
+  "filtrado": "148 propostas",
   "publicado_ms": 1797062935000,
   "titulo": "Desenvolvimento de sistema de captação e automação de audiência digital"
  },
@@ -522,7 +473,7 @@
  },
  "804844": {
   "avisou_novo": true,
-  "filtrado": "99 propostas",
+  "filtrado": "104 propostas",
   "publicado_ms": 1797117241000,
   "titulo": "Sistema para lives no TikTok"
  },
@@ -537,22 +488,22 @@
   "titulo": "Montar loja em marketplaces com CNPJ e configurações fiscais"
  },
  "804954": {
-  "filtrado": "303 propostas",
+  "filtrado": "375 propostas",
   "publicado_ms": 1797179646000,
   "titulo": "Sistema web para controle de pedidos e estoque de pequena loja"
  },
  "804955": {
-  "filtrado": "217 propostas",
+  "filtrado": "260 propostas",
   "publicado_ms": 1797179650000,
   "titulo": "Plataforma web de agendamento e gestão para rede de clínicas"
  },
  "804956": {
-  "filtrado": "290 propostas",
+  "filtrado": "345 propostas",
   "publicado_ms": 1797179654000,
   "titulo": "Site institucional com blog e painel para editar conteúdo"
  },
  "804969": {
-  "filtrado": "142 propostas",
+  "filtrado": "174 propostas",
   "publicado_ms": 1797187817000,
   "titulo": "Desenvolvedor full stack para pré-operação, implantação e pós-operação"
  },
@@ -573,7 +524,7 @@
  },
  "805009": {
   "avisou_novo": true,
-  "filtrado": "63 propostas",
+  "filtrado": "86 propostas",
   "publicado_ms": 1797208067000,
   "titulo": "Interface de aplicativo e vídeo animado de apresentação do app"
  },
@@ -593,7 +544,7 @@
   "titulo": "Jogos digitais de Truco, Uno, dominó e tabuleiro"
  },
  "805029": {
-  "filtrado": "111 propostas",
+  "filtrado": "188 propostas",
   "publicado_ms": 1797215877000,
   "titulo": "Finalizar conexão de agente de IA no n8n + Kapso (WhatsApp Coexistência)"
  },
@@ -618,22 +569,22 @@
   "titulo": "Criação de site institucional profissional, responsivo e editável"
  },
  "805195": {
-  "filtrado": "92 propostas",
+  "filtrado": "149 propostas",
   "publicado_ms": 1797273982000,
   "titulo": "Atualização do sistema de atendimento automático com IA"
  },
  "805210": {
-  "filtrado": "108 propostas",
+  "filtrado": "182 propostas",
   "publicado_ms": 1797278387000,
   "titulo": "Revisão de código Python e suporte técnico"
  },
  "805226": {
-  "filtrado": "81 propostas",
+  "filtrado": "126 propostas",
   "publicado_ms": 1797282434000,
   "titulo": "MVP de marketplace de limpeza (app/web + split) por etapas"
  },
  "805257": {
-  "filtrado": "120 propostas",
+  "filtrado": "273 propostas",
   "publicado_ms": 1797290313000,
   "titulo": "Criação de site institucional One Page responsivo para pequeno negócio"
  },
@@ -643,8 +594,94 @@
   "titulo": "Desenvolvimento de aplicativo web (PWA) integrado ao Excel"
  },
  "805294": {
+  "avisou_liberou": true,
   "avisou_novo": true,
   "publicado_ms": 1797299876000,
   "titulo": "Desenvolvimento de monitor de odds esportivas e surebet"
+ },
+ "805308": {
+  "filtrado": "129 propostas",
+  "publicado_ms": 1797332619000,
+  "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
+ },
+ "805314": {
+  "filtrado": "70 propostas",
+  "publicado_ms": 1797332843000,
+  "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
+ },
+ "805333": {
+  "filtrado": "125 propostas",
+  "publicado_ms": 1797320879000,
+  "titulo": "Finalização e configuração de site desenvolvido com Claude AI"
+ },
+ "805357": {
+  "avisou_novo": true,
+  "publicado_ms": 1797335613000,
+  "titulo": "Serviço de backup do WhatsApp por QR code"
+ },
+ "805359": {
+  "filtrado": "148 propostas",
+  "publicado_ms": 1797335658000,
+  "titulo": "Desenvolvimento de website com SEO profissional"
+ },
+ "805374": {
+  "filtrado": "131 propostas",
+  "publicado_ms": 1797340194000,
+  "titulo": "Construção de um blog de viagens e excursões"
+ },
+ "805413": {
+  "filtrado": "99 propostas",
+  "publicado_ms": 1797347728000,
+  "titulo": "Desenvolvimento de agente de IA para atendimento e vendas via WhatsApp"
+ },
+ "805424": {
+  "filtrado": "bloqueado por 'ios'",
+  "publicado_ms": 1797350554000,
+  "titulo": "App Android e iOS com assinaturas e painel administrativo"
+ },
+ "805439": {
+  "filtrado": "89 propostas",
+  "publicado_ms": 1797355858000,
+  "titulo": "Desenvolvimento de plataforma própria de automação e agendamento de posts"
+ },
+ "805442": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1797356108000,
+  "titulo": "Criação e otimização de jogos na Unreal Engine"
+ },
+ "805445": {
+  "avisou_novo": true,
+  "publicado_ms": 1797356926000,
+  "titulo": "Redesenho de telas de um sistema - UI/UX design"
+ },
+ "805464": {
+  "filtrado": "152 propostas",
+  "publicado_ms": 1797359738000,
+  "titulo": "Desenvolvimento de assistente corporativo com IA integrado ao WhatsApp"
+ },
+ "805469": {
+  "filtrado": "bloqueado por 'wordpress'",
+  "publicado_ms": 1797360255000,
+  "titulo": "Correção de site WordPress invadido, links quebrados, SEO técnico"
+ },
+ "805488": {
+  "avisou_novo": true,
+  "publicado_ms": 1797365194000,
+  "titulo": "Revisão independente de segurança e DevSecOps (Docker e n8n)"
+ },
+ "805540": {
+  "avisou_novo": true,
+  "publicado_ms": 1797378001000,
+  "titulo": "Instalar sistema Node.js em VPS"
+ },
+ "805563": {
+  "avisou_novo": true,
+  "publicado_ms": 1797388204000,
+  "titulo": "Designer para criar layout de página de vendas de suplemento (1 produto)"
+ },
+ "805569": {
+  "avisou_novo": true,
+  "publicado_ms": 1797389858000,
+  "titulo": "Desenvolvimento de servidor completo de MTA (GTA San Andreas Online)"
  }
 }
