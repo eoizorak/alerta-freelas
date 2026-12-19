@@ -1,34 +1,4 @@
 {
- "804120": {
-  "filtrado": "202 propostas",
-  "publicado_ms": 1796830062000,
-  "titulo": "Website imobiliário com painel administrativo e integração de API"
- },
- "804141": {
-  "filtrado": "289 propostas",
-  "publicado_ms": 1796834124000,
-  "titulo": "Criação de site institucional para empresa de serviços"
- },
- "804148": {
-  "filtrado": "134 propostas",
-  "publicado_ms": 1796836725000,
-  "titulo": "Automatização da criação de conteúdo com IA"
- },
- "804158": {
-  "filtrado": "bloqueado por 'ios'",
-  "publicado_ms": 1796839106000,
-  "titulo": "Desenvolvimento de aplicativo de streaming multiplataforma"
- },
- "804161": {
-  "filtrado": "136 propostas",
-  "publicado_ms": 1796839716000,
-  "titulo": "Criação e estruturação de canal de atendimento ao consumidor"
- },
- "804163": {
-  "filtrado": "198 propostas",
-  "publicado_ms": 1796839991000,
-  "titulo": "Criar sistema para simplificar a rotina administrativa"
- },
  "804196": {
   "avisou_novo": true,
   "publicado_ms": 1796846627000,
@@ -351,7 +321,7 @@
   "titulo": "Criação de site institucional profissional, responsivo e editável"
  },
  "805195": {
-  "filtrado": "227 propostas",
+  "filtrado": "228 propostas",
   "publicado_ms": 1797273982000,
   "titulo": "Atualização do sistema de atendimento automático com IA"
  },
@@ -361,12 +331,12 @@
   "titulo": "Revisão de código Python e suporte técnico"
  },
  "805226": {
-  "filtrado": "179 propostas",
+  "filtrado": "181 propostas",
   "publicado_ms": 1797282434000,
   "titulo": "MVP de marketplace de limpeza (app/web + split) por etapas"
  },
  "805257": {
-  "filtrado": "573 propostas",
+  "filtrado": "583 propostas",
   "publicado_ms": 1797290313000,
   "titulo": "Criação de site institucional One Page responsivo para pequeno negócio"
  },
@@ -387,7 +357,7 @@
   "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
  },
  "805314": {
-  "filtrado": "179 propostas",
+  "filtrado": "184 propostas",
   "publicado_ms": 1797332843000,
   "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
  },
@@ -398,7 +368,7 @@
  },
  "805357": {
   "avisou_novo": true,
-  "filtrado": "115 propostas",
+  "filtrado": "117 propostas",
   "publicado_ms": 1797335613000,
   "titulo": "Serviço de backup do WhatsApp por QR code"
  },
@@ -413,7 +383,7 @@
   "titulo": "Construção de um blog de viagens e excursões"
  },
  "805413": {
-  "filtrado": "272 propostas",
+  "filtrado": "273 propostas",
   "publicado_ms": 1797347728000,
   "titulo": "Desenvolvimento de agente de IA para atendimento e vendas via WhatsApp"
  },
@@ -423,7 +393,7 @@
   "titulo": "App Android e iOS com assinaturas e painel administrativo"
  },
  "805439": {
-  "filtrado": "179 propostas",
+  "filtrado": "180 propostas",
   "publicado_ms": 1797355858000,
   "titulo": "Desenvolvimento de plataforma própria de automação e agendamento de posts"
  },
@@ -434,7 +404,7 @@
  },
  "805445": {
   "avisou_novo": true,
-  "filtrado": "115 propostas",
+  "filtrado": "116 propostas",
   "publicado_ms": 1797356926000,
   "titulo": "Redesenho de telas de um sistema - UI/UX design"
  },
@@ -456,13 +426,13 @@
  },
  "805540": {
   "avisou_novo": true,
-  "filtrado": "169 propostas",
+  "filtrado": "172 propostas",
   "publicado_ms": 1797378001000,
   "titulo": "Instalar sistema Node.js em VPS"
  },
  "805563": {
   "avisou_novo": true,
-  "filtrado": "255 propostas",
+  "filtrado": "258 propostas",
   "publicado_ms": 1797388204000,
   "titulo": "Designer para criar layout de página de vendas de suplemento (1 produto)"
  },
@@ -498,12 +468,12 @@
  },
  "805627": {
   "avisou_novo": true,
-  "filtrado": "199 propostas",
+  "filtrado": "201 propostas",
   "publicado_ms": 1797429526000,
   "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
  },
  "805639": {
-  "filtrado": "174 propostas",
+  "filtrado": "176 propostas",
   "publicado_ms": 1797432609000,
   "titulo": "Desenvolvimento full stack de plataforma digital de pagamentos e carteira"
  },
@@ -524,7 +494,7 @@
  },
  "805755": {
   "avisou_novo": true,
-  "filtrado": "157 propostas",
+  "filtrado": "158 propostas",
   "publicado_ms": 1797461707000,
   "titulo": "Desenvolvimento de sistema de autoatendimento + Meta Pixel + tráfego pago"
  },
@@ -536,22 +506,22 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "308 propostas",
+  "filtrado": "315 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
  "805808": {
-  "filtrado": "238 propostas",
+  "filtrado": "244 propostas",
   "publicado_ms": 1797500778000,
   "titulo": "Criação de agente de IA para WhatsApp"
  },
  "805811": {
-  "filtrado": "251 propostas",
+  "filtrado": "261 propostas",
   "publicado_ms": 1797505374000,
   "titulo": "Desenvolvimento de website moderno e bilíngue"
  },
  "805818": {
-  "filtrado": "214 propostas",
+  "filtrado": "219 propostas",
   "publicado_ms": 1797507663000,
   "titulo": "Site com catálogo e sistema de orçamentos para materiais de construção"
  },
@@ -561,7 +531,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "352 propostas",
+  "filtrado": "365 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -587,7 +557,7 @@
   "titulo": "Plataforma web Double (Par/Ímpar) integrada à API da Deriv"
  },
  "805905": {
-  "filtrado": "277 propostas",
+  "filtrado": "289 propostas",
   "publicado_ms": 1797531872000,
   "titulo": "Sistema web personalizado de gestão financeira para consultório psicológico"
  },
@@ -602,18 +572,18 @@
   "titulo": "Manutenção de site, uso de IA e WordPress"
  },
  "805947": {
-  "filtrado": "125 propostas",
+  "filtrado": "128 propostas",
   "publicado_ms": 1797541004000,
   "titulo": "Sistema de postagens automáticas"
  },
  "805951": {
-  "filtrado": "137 propostas",
+  "filtrado": "147 propostas",
   "publicado_ms": 1797542560000,
   "titulo": "Desenvolvedor full stack - PHP, MySQL, APIs e automação com IA"
  },
  "805963": {
   "avisou_novo": true,
-  "filtrado": "83 propostas",
+  "filtrado": "87 propostas",
   "publicado_ms": 1797546539000,
   "titulo": "Sistema automático de clipagem de lives"
  },
@@ -630,12 +600,12 @@
  },
  "805969": {
   "avisou_novo": true,
-  "filtrado": "301 propostas",
+  "filtrado": "323 propostas",
   "publicado_ms": 1797548687000,
   "titulo": "Criação de site para uma construtora de pequeno porte"
  },
  "805974": {
-  "filtrado": "153 propostas",
+  "filtrado": "163 propostas",
   "publicado_ms": 1797550844000,
   "titulo": "Revisão de código Python e suporte técnico em sistema IoT"
  },
@@ -646,18 +616,18 @@
   "titulo": "Sistema de Arbitragem de Criptomoedas"
  },
  "805998": {
-  "filtrado": "104 propostas",
+  "filtrado": "113 propostas",
   "publicado_ms": 1797561540000,
   "titulo": "Site para vendas de contas do Blox Fruits"
  },
  "806002": {
   "avisou_novo": true,
-  "filtrado": "183 propostas",
+  "filtrado": "200 propostas",
   "publicado_ms": 1797567727000,
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "155 propostas",
+  "filtrado": "173 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -672,7 +642,7 @@
   "titulo": "Desenvolvedor Unity 3D (C#) para Protótipo de Jogo Puzzle Mobile"
  },
  "806085": {
-  "filtrado": "124 propostas",
+  "filtrado": "146 propostas",
   "publicado_ms": 1797608018000,
   "titulo": "Desenvolvimento de MVP SaaS de relacionamento para casais com IA"
  },
@@ -685,5 +655,15 @@
   "filtrado": "bloqueado por 'wordpress'",
   "publicado_ms": 1797622304000,
   "titulo": "Ajuste pontual em WordPress/WooCommerce para inserir textos e FAQs"
+ },
+ "806245": {
+  "avisou_novo": true,
+  "publicado_ms": 1797691470000,
+  "titulo": "Otimização de loja virtual Nuvemshop + Bling"
+ },
+ "806277": {
+  "avisou_novo": true,
+  "publicado_ms": 1797705056000,
+  "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  }
 }
