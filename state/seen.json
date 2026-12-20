@@ -1,20 +1,4 @@
 {
- "804275": {
-  "avisou_novo": true,
-  "filtrado": "123 propostas",
-  "publicado_ms": 1796865723000,
-  "titulo": "Dashboard financeiro para visualizar gastos"
- },
- "804280": {
-  "avisou_novo": true,
-  "publicado_ms": 1796868807000,
-  "titulo": "Desenvolvimento e Criação de Sites Profissionais"
- },
- "804299": {
-  "filtrado": "231 propostas",
-  "publicado_ms": 1796879448000,
-  "titulo": "Automação da oficina utilizando Claude e n8n"
- },
  "804315": {
   "filtrado": "bloqueado por 'shopify'",
   "publicado_ms": 1796896121000,
@@ -305,7 +289,7 @@
   "titulo": "MVP de marketplace de limpeza (app/web + split) por etapas"
  },
  "805257": {
-  "filtrado": "589 propostas",
+  "filtrado": "593 propostas",
   "publicado_ms": 1797290313000,
   "titulo": "Criação de site institucional One Page responsivo para pequeno negócio"
  },
@@ -326,7 +310,7 @@
   "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
  },
  "805314": {
-  "filtrado": "186 propostas",
+  "filtrado": "187 propostas",
   "publicado_ms": 1797332843000,
   "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
  },
@@ -352,7 +336,7 @@
   "titulo": "Construção de um blog de viagens e excursões"
  },
  "805413": {
-  "filtrado": "278 propostas",
+  "filtrado": "279 propostas",
   "publicado_ms": 1797347728000,
   "titulo": "Desenvolvimento de agente de IA para atendimento e vendas via WhatsApp"
  },
@@ -389,7 +373,7 @@
  },
  "805488": {
   "avisou_novo": true,
-  "filtrado": "98 propostas",
+  "filtrado": "99 propostas",
   "publicado_ms": 1797365194000,
   "titulo": "Revisão independente de segurança e DevSecOps (Docker e n8n)"
  },
@@ -431,13 +415,13 @@
  "805613": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "70 propostas",
+  "filtrado": "71 propostas",
   "publicado_ms": 1797425837000,
   "titulo": "Consultoria em segurança cibernética, infraestrutura cloud e streaming"
  },
  "805627": {
   "avisou_novo": true,
-  "filtrado": "203 propostas",
+  "filtrado": "204 propostas",
   "publicado_ms": 1797429526000,
   "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
  },
@@ -463,7 +447,7 @@
  },
  "805755": {
   "avisou_novo": true,
-  "filtrado": "159 propostas",
+  "filtrado": "162 propostas",
   "publicado_ms": 1797461707000,
   "titulo": "Desenvolvimento de sistema de autoatendimento + Meta Pixel + tráfego pago"
  },
@@ -475,22 +459,22 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "320 propostas",
+  "filtrado": "322 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
  "805808": {
-  "filtrado": "251 propostas",
+  "filtrado": "258 propostas",
   "publicado_ms": 1797500778000,
   "titulo": "Criação de agente de IA para WhatsApp"
  },
  "805811": {
-  "filtrado": "268 propostas",
+  "filtrado": "271 propostas",
   "publicado_ms": 1797505374000,
   "titulo": "Desenvolvimento de website moderno e bilíngue"
  },
  "805818": {
-  "filtrado": "223 propostas",
+  "filtrado": "224 propostas",
   "publicado_ms": 1797507663000,
   "titulo": "Site com catálogo e sistema de orçamentos para materiais de construção"
  },
@@ -500,7 +484,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "382 propostas",
+  "filtrado": "391 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -526,7 +510,7 @@
   "titulo": "Plataforma web Double (Par/Ímpar) integrada à API da Deriv"
  },
  "805905": {
-  "filtrado": "303 propostas",
+  "filtrado": "310 propostas",
   "publicado_ms": 1797531872000,
   "titulo": "Sistema web personalizado de gestão financeira para consultório psicológico"
  },
@@ -541,12 +525,12 @@
   "titulo": "Manutenção de site, uso de IA e WordPress"
  },
  "805947": {
-  "filtrado": "130 propostas",
+  "filtrado": "131 propostas",
   "publicado_ms": 1797541004000,
   "titulo": "Sistema de postagens automáticas"
  },
  "805951": {
-  "filtrado": "150 propostas",
+  "filtrado": "153 propostas",
   "publicado_ms": 1797542560000,
   "titulo": "Desenvolvedor full stack - PHP, MySQL, APIs e automação com IA"
  },
@@ -556,7 +540,7 @@
  },
  "805963": {
   "avisou_novo": true,
-  "filtrado": "92 propostas",
+  "filtrado": "93 propostas",
   "publicado_ms": 1797546539000,
   "titulo": "Sistema automático de clipagem de lives"
  },
@@ -573,12 +557,12 @@
  },
  "805969": {
   "avisou_novo": true,
-  "filtrado": "346 propostas",
+  "filtrado": "357 propostas",
   "publicado_ms": 1797548687000,
   "titulo": "Criação de site para uma construtora de pequeno porte"
  },
  "805974": {
-  "filtrado": "176 propostas",
+  "filtrado": "180 propostas",
   "publicado_ms": 1797550844000,
   "titulo": "Revisão de código Python e suporte técnico em sistema IoT"
  },
@@ -589,18 +573,18 @@
   "titulo": "Sistema de Arbitragem de Criptomoedas"
  },
  "805998": {
-  "filtrado": "121 propostas",
+  "filtrado": "126 propostas",
   "publicado_ms": 1797561540000,
   "titulo": "Site para vendas de contas do Blox Fruits"
  },
  "806002": {
   "avisou_novo": true,
-  "filtrado": "208 propostas",
+  "filtrado": "216 propostas",
   "publicado_ms": 1797567727000,
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "194 propostas",
+  "filtrado": "202 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -615,7 +599,7 @@
   "titulo": "Desenvolvedor Unity 3D (C#) para Protótipo de Jogo Puzzle Mobile"
  },
  "806085": {
-  "filtrado": "161 propostas",
+  "filtrado": "170 propostas",
   "publicado_ms": 1797608018000,
   "titulo": "Desenvolvimento de MVP SaaS de relacionamento para casais com IA"
  },
@@ -636,7 +620,7 @@
  },
  "806277": {
   "avisou_novo": true,
-  "filtrado": "66 propostas",
+  "filtrado": "71 propostas",
   "publicado_ms": 1797705056000,
   "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  },
@@ -654,5 +638,15 @@
   "avisou_novo": true,
   "publicado_ms": 1797723818000,
   "titulo": "Canal de games, Minecraft, roblox e React"
+ },
+ "806316": {
+  "avisou_novo": true,
+  "publicado_ms": 1797730116000,
+  "titulo": "Revisão e implementação de segurança em plataforma EdTech com Node.js"
+ },
+ "806324": {
+  "avisou_novo": true,
+  "publicado_ms": 1797740352000,
+  "titulo": "Testar assistente de atendimento por chat conversando como cliente"
  }
 }
