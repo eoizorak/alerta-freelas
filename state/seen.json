@@ -1,9 +1,4 @@
 {
- "804343": {
-  "filtrado": "142 propostas",
-  "publicado_ms": 1796905168000,
-  "titulo": "Script em Python para jogar automaticamente um jogo idle na web"
- },
  "804413": {
   "filtrado": "sem palavra-chave",
   "publicado_ms": 1796921322000,
@@ -305,7 +300,7 @@
   "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
  },
  "805314": {
-  "filtrado": "188 propostas",
+  "filtrado": "190 propostas",
   "publicado_ms": 1797332843000,
   "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
  },
@@ -331,7 +326,7 @@
   "titulo": "Construção de um blog de viagens e excursões"
  },
  "805413": {
-  "filtrado": "279 propostas",
+  "filtrado": "283 propostas",
   "publicado_ms": 1797347728000,
   "titulo": "Desenvolvimento de agente de IA para atendimento e vendas via WhatsApp"
  },
@@ -341,7 +336,7 @@
   "titulo": "App Android e iOS com assinaturas e painel administrativo"
  },
  "805439": {
-  "filtrado": "184 propostas",
+  "filtrado": "186 propostas",
   "publicado_ms": 1797355858000,
   "titulo": "Desenvolvimento de plataforma própria de automação e agendamento de posts"
  },
@@ -352,7 +347,7 @@
  },
  "805445": {
   "avisou_novo": true,
-  "filtrado": "118 propostas",
+  "filtrado": "120 propostas",
   "publicado_ms": 1797356926000,
   "titulo": "Redesenho de telas de um sistema - UI/UX design"
  },
@@ -380,7 +375,7 @@
  },
  "805563": {
   "avisou_novo": true,
-  "filtrado": "261 propostas",
+  "filtrado": "264 propostas",
   "publicado_ms": 1797388204000,
   "titulo": "Designer para criar layout de página de vendas de suplemento (1 produto)"
  },
@@ -416,12 +411,12 @@
  },
  "805627": {
   "avisou_novo": true,
-  "filtrado": "204 propostas",
+  "filtrado": "206 propostas",
   "publicado_ms": 1797429526000,
   "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
  },
  "805639": {
-  "filtrado": "178 propostas",
+  "filtrado": "181 propostas",
   "publicado_ms": 1797432609000,
   "titulo": "Desenvolvimento full stack de plataforma digital de pagamentos e carteira"
  },
@@ -442,7 +437,7 @@
  },
  "805755": {
   "avisou_novo": true,
-  "filtrado": "162 propostas",
+  "filtrado": "166 propostas",
   "publicado_ms": 1797461707000,
   "titulo": "Desenvolvimento de sistema de autoatendimento + Meta Pixel + tráfego pago"
  },
@@ -454,17 +449,17 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "323 propostas",
+  "filtrado": "330 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
  "805808": {
-  "filtrado": "259 propostas",
+  "filtrado": "268 propostas",
   "publicado_ms": 1797500778000,
   "titulo": "Criação de agente de IA para WhatsApp"
  },
  "805811": {
-  "filtrado": "272 propostas",
+  "filtrado": "280 propostas",
   "publicado_ms": 1797505374000,
   "titulo": "Desenvolvimento de website moderno e bilíngue"
  },
@@ -479,7 +474,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "392 propostas",
+  "filtrado": "407 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -505,7 +500,7 @@
   "titulo": "Plataforma web Double (Par/Ímpar) integrada à API da Deriv"
  },
  "805905": {
-  "filtrado": "311 propostas",
+  "filtrado": "321 propostas",
   "publicado_ms": 1797531872000,
   "titulo": "Sistema web personalizado de gestão financeira para consultório psicológico"
  },
@@ -520,12 +515,12 @@
   "titulo": "Manutenção de site, uso de IA e WordPress"
  },
  "805947": {
-  "filtrado": "131 propostas",
+  "filtrado": "135 propostas",
   "publicado_ms": 1797541004000,
   "titulo": "Sistema de postagens automáticas"
  },
  "805951": {
-  "filtrado": "153 propostas",
+  "filtrado": "158 propostas",
   "publicado_ms": 1797542560000,
   "titulo": "Desenvolvedor full stack - PHP, MySQL, APIs e automação com IA"
  },
@@ -535,7 +530,7 @@
  },
  "805963": {
   "avisou_novo": true,
-  "filtrado": "94 propostas",
+  "filtrado": "97 propostas",
   "publicado_ms": 1797546539000,
   "titulo": "Sistema automático de clipagem de lives"
  },
@@ -552,34 +547,35 @@
  },
  "805969": {
   "avisou_novo": true,
-  "filtrado": "359 propostas",
+  "filtrado": "380 propostas",
   "publicado_ms": 1797548687000,
   "titulo": "Criação de site para uma construtora de pequeno porte"
  },
  "805974": {
-  "filtrado": "181 propostas",
+  "filtrado": "196 propostas",
   "publicado_ms": 1797550844000,
   "titulo": "Revisão de código Python e suporte técnico em sistema IoT"
  },
  "805978": {
   "avisou_liberou": true,
   "avisou_novo": true,
+  "filtrado": "63 propostas",
   "publicado_ms": 1797551382000,
   "titulo": "Sistema de Arbitragem de Criptomoedas"
  },
  "805998": {
-  "filtrado": "126 propostas",
+  "filtrado": "132 propostas",
   "publicado_ms": 1797561540000,
   "titulo": "Site para vendas de contas do Blox Fruits"
  },
  "806002": {
   "avisou_novo": true,
-  "filtrado": "217 propostas",
+  "filtrado": "231 propostas",
   "publicado_ms": 1797567727000,
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "202 propostas",
+  "filtrado": "210 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -594,7 +590,7 @@
   "titulo": "Desenvolvedor Unity 3D (C#) para Protótipo de Jogo Puzzle Mobile"
  },
  "806085": {
-  "filtrado": "170 propostas",
+  "filtrado": "187 propostas",
   "publicado_ms": 1797608018000,
   "titulo": "Desenvolvimento de MVP SaaS de relacionamento para casais com IA"
  },
@@ -615,7 +611,7 @@
  },
  "806277": {
   "avisou_novo": true,
-  "filtrado": "74 propostas",
+  "filtrado": "83 propostas",
   "publicado_ms": 1797705056000,
   "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  },
@@ -643,5 +639,20 @@
   "avisou_novo": true,
   "publicado_ms": 1797740352000,
   "titulo": "Testar assistente de atendimento por chat conversando como cliente"
+ },
+ "806356": {
+  "filtrado": "bloqueado por 'ios'",
+  "publicado_ms": 1797770675000,
+  "titulo": "Publicar e configurar PWA para instalação no iPhone"
+ },
+ "806358": {
+  "avisou_novo": true,
+  "publicado_ms": 1797769914000,
+  "titulo": "Criação de layout de páginas para site"
+ },
+ "806368": {
+  "avisou_novo": true,
+  "publicado_ms": 1797777105000,
+  "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  }
 }
