@@ -1,26 +1,4 @@
 {
- "804515": {
-  "filtrado": "307 propostas",
-  "publicado_ms": 1796950572000,
-  "titulo": "Criação de landing page para website"
- },
- "804516": {
-  "avisou_novo": true,
-  "filtrado": "418 propostas",
-  "publicado_ms": 1796950577000,
-  "titulo": "Teste de site com registro de erros"
- },
- "804518": {
-  "avisou_novo": true,
-  "filtrado": "205 propostas",
-  "publicado_ms": 1796952180000,
-  "titulo": "Desenvolvimento Full Stack para evolução de SaaS náutico"
- },
- "804524": {
-  "filtrado": "bloqueado por 'wordpress'",
-  "publicado_ms": 1796952826000,
-  "titulo": "Template visual para plataforma EAD em WordPress"
- },
  "804535": {
   "avisou_novo": true,
   "publicado_ms": 1796957851000,
@@ -243,12 +221,12 @@
   "titulo": "Revisão de código Python e suporte técnico"
  },
  "805226": {
-  "filtrado": "183 propostas",
+  "filtrado": "187 propostas",
   "publicado_ms": 1797282434000,
   "titulo": "MVP de marketplace de limpeza (app/web + split) por etapas"
  },
  "805257": {
-  "filtrado": "594 propostas",
+  "filtrado": "619 propostas",
   "publicado_ms": 1797290313000,
   "titulo": "Criação de site institucional One Page responsivo para pequeno negócio"
  },
@@ -269,7 +247,7 @@
   "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
  },
  "805314": {
-  "filtrado": "192 propostas",
+  "filtrado": "193 propostas",
   "publicado_ms": 1797332843000,
   "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
  },
@@ -280,7 +258,7 @@
  },
  "805357": {
   "avisou_novo": true,
-  "filtrado": "117 propostas",
+  "filtrado": "116 propostas",
   "publicado_ms": 1797335613000,
   "titulo": "Serviço de backup do WhatsApp por QR code"
  },
@@ -295,7 +273,7 @@
   "titulo": "Construção de um blog de viagens e excursões"
  },
  "805413": {
-  "filtrado": "290 propostas",
+  "filtrado": "291 propostas",
   "publicado_ms": 1797347728000,
   "titulo": "Desenvolvimento de agente de IA para atendimento e vendas via WhatsApp"
  },
@@ -305,7 +283,7 @@
   "titulo": "App Android e iOS com assinaturas e painel administrativo"
  },
  "805439": {
-  "filtrado": "189 propostas",
+  "filtrado": "190 propostas",
   "publicado_ms": 1797355858000,
   "titulo": "Desenvolvimento de plataforma própria de automação e agendamento de posts"
  },
@@ -316,7 +294,7 @@
  },
  "805445": {
   "avisou_novo": true,
-  "filtrado": "122 propostas",
+  "filtrado": "123 propostas",
   "publicado_ms": 1797356926000,
   "titulo": "Redesenho de telas de um sistema - UI/UX design"
  },
@@ -332,7 +310,7 @@
  },
  "805488": {
   "avisou_novo": true,
-  "filtrado": "102 propostas",
+  "filtrado": "103 propostas",
   "publicado_ms": 1797365194000,
   "titulo": "Revisão independente de segurança e DevSecOps (Docker e n8n)"
  },
@@ -344,7 +322,7 @@
  },
  "805563": {
   "avisou_novo": true,
-  "filtrado": "269 propostas",
+  "filtrado": "270 propostas",
   "publicado_ms": 1797388204000,
   "titulo": "Designer para criar layout de página de vendas de suplemento (1 produto)"
  },
@@ -374,13 +352,13 @@
  "805613": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "73 propostas",
+  "filtrado": "74 propostas",
   "publicado_ms": 1797425837000,
   "titulo": "Consultoria em segurança cibernética, infraestrutura cloud e streaming"
  },
  "805627": {
   "avisou_novo": true,
-  "filtrado": "207 propostas",
+  "filtrado": "208 propostas",
   "publicado_ms": 1797429526000,
   "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
  },
@@ -418,17 +396,17 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "345 propostas",
+  "filtrado": "349 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
  "805808": {
-  "filtrado": "276 propostas",
+  "filtrado": "278 propostas",
   "publicado_ms": 1797500778000,
   "titulo": "Criação de agente de IA para WhatsApp"
  },
  "805811": {
-  "filtrado": "292 propostas",
+  "filtrado": "295 propostas",
   "publicado_ms": 1797505374000,
   "titulo": "Desenvolvimento de website moderno e bilíngue"
  },
@@ -443,7 +421,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "427 propostas",
+  "filtrado": "428 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -469,7 +447,7 @@
   "titulo": "Plataforma web Double (Par/Ímpar) integrada à API da Deriv"
  },
  "805905": {
-  "filtrado": "333 propostas",
+  "filtrado": "338 propostas",
   "publicado_ms": 1797531872000,
   "titulo": "Sistema web personalizado de gestão financeira para consultório psicológico"
  },
@@ -484,23 +462,23 @@
   "titulo": "Manutenção de site, uso de IA e WordPress"
  },
  "805947": {
-  "filtrado": "138 propostas",
+  "filtrado": "139 propostas",
   "publicado_ms": 1797541004000,
   "titulo": "Sistema de postagens automáticas"
  },
  "805951": {
-  "filtrado": "164 propostas",
+  "filtrado": "165 propostas",
   "publicado_ms": 1797542560000,
   "titulo": "Desenvolvedor full stack - PHP, MySQL, APIs e automação com IA"
  },
  "805956": {
-  "filtrado": "64 propostas",
+  "filtrado": "67 propostas",
   "publicado_ms": 1797545026000,
   "titulo": "Data engineering for AI agent and chatbot development"
  },
  "805963": {
   "avisou_novo": true,
-  "filtrado": "102 propostas",
+  "filtrado": "103 propostas",
   "publicado_ms": 1797546539000,
   "titulo": "Sistema automático de clipagem de lives"
  },
@@ -517,7 +495,7 @@
  },
  "805969": {
   "avisou_novo": true,
-  "filtrado": "399 propostas",
+  "filtrado": "406 propostas",
   "publicado_ms": 1797548687000,
   "titulo": "Criação de site para uma construtora de pequeno porte"
  },
@@ -534,18 +512,18 @@
   "titulo": "Sistema de Arbitragem de Criptomoedas"
  },
  "805998": {
-  "filtrado": "140 propostas",
+  "filtrado": "143 propostas",
   "publicado_ms": 1797561540000,
   "titulo": "Site para vendas de contas do Blox Fruits"
  },
  "806002": {
   "avisou_novo": true,
-  "filtrado": "245 propostas",
+  "filtrado": "251 propostas",
   "publicado_ms": 1797567727000,
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "228 propostas",
+  "filtrado": "230 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -560,7 +538,7 @@
   "titulo": "Desenvolvedor Unity 3D (C#) para Protótipo de Jogo Puzzle Mobile"
  },
  "806085": {
-  "filtrado": "204 propostas",
+  "filtrado": "208 propostas",
   "publicado_ms": 1797608018000,
   "titulo": "Desenvolvimento de MVP SaaS de relacionamento para casais com IA"
  },
@@ -581,7 +559,7 @@
  },
  "806277": {
   "avisou_novo": true,
-  "filtrado": "120 propostas",
+  "filtrado": "130 propostas",
   "publicado_ms": 1797705056000,
   "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  },
@@ -602,7 +580,7 @@
  },
  "806316": {
   "avisou_novo": true,
-  "filtrado": "61 propostas",
+  "filtrado": "71 propostas",
   "publicado_ms": 1797730116000,
   "titulo": "Revisão e implementação de segurança em plataforma EdTech com Node.js"
  },
@@ -618,13 +596,13 @@
  },
  "806358": {
   "avisou_novo": true,
-  "filtrado": "73 propostas",
+  "filtrado": "76 propostas",
   "publicado_ms": 1797769914000,
   "titulo": "Criação de layout de páginas para site"
  },
  "806368": {
   "avisou_novo": true,
-  "filtrado": "63 propostas",
+  "filtrado": "65 propostas",
   "publicado_ms": 1797777105000,
   "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  },
@@ -655,6 +633,7 @@
  },
  "806432": {
   "avisou_novo": true,
+  "filtrado": "66 propostas",
   "publicado_ms": 1797808481000,
   "titulo": "Script Python com Whisper para transcrever vídeos do Google Drive"
  },
@@ -662,5 +641,10 @@
   "avisou_novo": true,
   "publicado_ms": 1797808904000,
   "titulo": "Criação de Clone Digital (Avatar de Imagem + Clonagem de Voz em PT-BR) para"
+ },
+ "806446": {
+  "avisou_novo": true,
+  "publicado_ms": 1797816781000,
+  "titulo": "Chave de API para Google Places (New) (Urgente)"
  }
 }
