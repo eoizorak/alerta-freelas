@@ -1,49 +1,4 @@
 {
- "804545": {
-  "filtrado": "240 propostas",
-  "publicado_ms": 1796987413000,
-  "titulo": "Desenvolvimento de sistema de gestão para comércio e assistência técnica"
- },
- "804575": {
-  "filtrado": "234 propostas",
-  "publicado_ms": 1796989737000,
-  "titulo": "Site comparador de preços de materiais odontológicos"
- },
- "804595": {
-  "filtrado": "131 propostas",
-  "publicado_ms": 1796994387000,
-  "titulo": "Automação de cotação de autopeças via WhatsApp com IA e n8n"
- },
- "804633": {
-  "filtrado": "243 propostas",
-  "publicado_ms": 1797006273000,
-  "titulo": "Automação de envio de boletos via WhatsApp para carteira"
- },
- "804636": {
-  "filtrado": "249 propostas",
-  "publicado_ms": 1797006815000,
-  "titulo": "Site de arquitetura de interiores com portfólio interativo"
- },
- "804656": {
-  "filtrado": "193 propostas",
-  "publicado_ms": 1797013304000,
-  "titulo": "Portal imobiliário com mapa, leads, assinatura e chat para corretores"
- },
- "804657": {
-  "filtrado": "178 propostas",
-  "publicado_ms": 1797013432000,
-  "titulo": "Sistema de venda de ingressos"
- },
- "804659": {
-  "filtrado": "243 propostas",
-  "publicado_ms": 1797013611000,
-  "titulo": "Plataforma de cardápio digital para múltiplos estabelecimentos"
- },
- "804660": {
-  "filtrado": "193 propostas",
-  "publicado_ms": 1797013801000,
-  "titulo": "Sistema completo de fretes e mudanças"
- },
  "804682": {
   "filtrado": "413 propostas",
   "publicado_ms": 1797017843000,
@@ -273,7 +228,7 @@
   "titulo": "App Android e iOS com assinaturas e painel administrativo"
  },
  "805439": {
-  "filtrado": "190 propostas",
+  "filtrado": "194 propostas",
   "publicado_ms": 1797355858000,
   "titulo": "Desenvolvimento de plataforma própria de automação e agendamento de posts"
  },
@@ -284,7 +239,7 @@
  },
  "805445": {
   "avisou_novo": true,
-  "filtrado": "124 propostas",
+  "filtrado": "127 propostas",
   "publicado_ms": 1797356926000,
   "titulo": "Redesenho de telas de um sistema - UI/UX design"
  },
@@ -300,19 +255,19 @@
  },
  "805488": {
   "avisou_novo": true,
-  "filtrado": "103 propostas",
+  "filtrado": "115 propostas",
   "publicado_ms": 1797365194000,
   "titulo": "Revisão independente de segurança e DevSecOps (Docker e n8n)"
  },
  "805540": {
   "avisou_novo": true,
-  "filtrado": "180 propostas",
+  "filtrado": "190 propostas",
   "publicado_ms": 1797378001000,
   "titulo": "Instalar sistema Node.js em VPS"
  },
  "805563": {
   "avisou_novo": true,
-  "filtrado": "273 propostas",
+  "filtrado": "283 propostas",
   "publicado_ms": 1797388204000,
   "titulo": "Designer para criar layout de página de vendas de suplemento (1 produto)"
  },
@@ -335,25 +290,25 @@
  "805605": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "67 propostas",
+  "filtrado": "70 propostas",
   "publicado_ms": 1797422100000,
   "titulo": "Suporte para configuração ONU GPON TPLink XZ000-G7"
  },
  "805613": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "74 propostas",
+  "filtrado": "81 propostas",
   "publicado_ms": 1797425837000,
   "titulo": "Consultoria em segurança cibernética, infraestrutura cloud e streaming"
  },
  "805627": {
   "avisou_novo": true,
-  "filtrado": "208 propostas",
+  "filtrado": "221 propostas",
   "publicado_ms": 1797429526000,
   "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
  },
  "805639": {
-  "filtrado": "183 propostas",
+  "filtrado": "190 propostas",
   "publicado_ms": 1797432609000,
   "titulo": "Desenvolvimento full stack de plataforma digital de pagamentos e carteira"
  },
@@ -374,7 +329,7 @@
  },
  "805755": {
   "avisou_novo": true,
-  "filtrado": "171 propostas",
+  "filtrado": "177 propostas",
   "publicado_ms": 1797461707000,
   "titulo": "Desenvolvimento de sistema de autoatendimento + Meta Pixel + tráfego pago"
  },
@@ -386,17 +341,17 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "353 propostas",
+  "filtrado": "376 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
  "805808": {
-  "filtrado": "279 propostas",
+  "filtrado": "289 propostas",
   "publicado_ms": 1797500778000,
   "titulo": "Criação de agente de IA para WhatsApp"
  },
  "805811": {
-  "filtrado": "300 propostas",
+  "filtrado": "326 propostas",
   "publicado_ms": 1797505374000,
   "titulo": "Desenvolvimento de website moderno e bilíngue"
  },
@@ -411,7 +366,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "433 propostas",
+  "filtrado": "466 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -437,7 +392,7 @@
   "titulo": "Plataforma web Double (Par/Ímpar) integrada à API da Deriv"
  },
  "805905": {
-  "filtrado": "343 propostas",
+  "filtrado": "375 propostas",
   "publicado_ms": 1797531872000,
   "titulo": "Sistema web personalizado de gestão financeira para consultório psicológico"
  },
@@ -452,23 +407,23 @@
   "titulo": "Manutenção de site, uso de IA e WordPress"
  },
  "805947": {
-  "filtrado": "139 propostas",
+  "filtrado": "146 propostas",
   "publicado_ms": 1797541004000,
   "titulo": "Sistema de postagens automáticas"
  },
  "805951": {
-  "filtrado": "169 propostas",
+  "filtrado": "182 propostas",
   "publicado_ms": 1797542560000,
   "titulo": "Desenvolvedor full stack - PHP, MySQL, APIs e automação com IA"
  },
  "805956": {
-  "filtrado": "71 propostas",
+  "filtrado": "79 propostas",
   "publicado_ms": 1797545026000,
   "titulo": "Data engineering for AI agent and chatbot development"
  },
  "805963": {
   "avisou_novo": true,
-  "filtrado": "105 propostas",
+  "filtrado": "109 propostas",
   "publicado_ms": 1797546539000,
   "titulo": "Sistema automático de clipagem de lives"
  },
@@ -485,7 +440,7 @@
  },
  "805969": {
   "avisou_novo": true,
-  "filtrado": "417 propostas",
+  "filtrado": "467 propostas",
   "publicado_ms": 1797548687000,
   "titulo": "Criação de site para uma construtora de pequeno porte"
  },
@@ -497,12 +452,12 @@
  "805978": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "66 propostas",
+  "filtrado": "67 propostas",
   "publicado_ms": 1797551382000,
   "titulo": "Sistema de Arbitragem de Criptomoedas"
  },
  "805998": {
-  "filtrado": "144 propostas",
+  "filtrado": "154 propostas",
   "publicado_ms": 1797561540000,
   "titulo": "Site para vendas de contas do Blox Fruits"
  },
@@ -513,7 +468,7 @@
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "232 propostas",
+  "filtrado": "254 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -528,7 +483,7 @@
   "titulo": "Desenvolvedor Unity 3D (C#) para Protótipo de Jogo Puzzle Mobile"
  },
  "806085": {
-  "filtrado": "209 propostas",
+  "filtrado": "236 propostas",
   "publicado_ms": 1797608018000,
   "titulo": "Desenvolvimento de MVP SaaS de relacionamento para casais com IA"
  },
@@ -549,7 +504,7 @@
  },
  "806277": {
   "avisou_novo": true,
-  "filtrado": "140 propostas",
+  "filtrado": "173 propostas",
   "publicado_ms": 1797705056000,
   "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  },
@@ -570,7 +525,7 @@
  },
  "806316": {
   "avisou_novo": true,
-  "filtrado": "77 propostas",
+  "filtrado": "116 propostas",
   "publicado_ms": 1797730116000,
   "titulo": "Revisão e implementação de segurança em plataforma EdTech com Node.js"
  },
@@ -592,12 +547,13 @@
  },
  "806368": {
   "avisou_novo": true,
-  "filtrado": "67 propostas",
+  "filtrado": "180 propostas",
   "publicado_ms": 1797777105000,
   "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  },
  "806384": {
   "avisou_novo": true,
+  "filtrado": "106 propostas",
   "publicado_ms": 1797790340000,
   "titulo": "Conversar como cliente com assistente de imobiliária e relatar erros"
  },
@@ -623,7 +579,7 @@
  },
  "806432": {
   "avisou_novo": true,
-  "filtrado": "67 propostas",
+  "filtrado": "106 propostas",
   "publicado_ms": 1797808481000,
   "titulo": "Script Python com Whisper para transcrever vídeos do Google Drive"
  },
@@ -641,5 +597,55 @@
   "avisou_novo": true,
   "publicado_ms": 1797827024000,
   "titulo": "Desenvolvedor de sites profissionais e responsivos"
+ },
+ "806464": {
+  "filtrado": "102 propostas",
+  "publicado_ms": 1797831754000,
+  "titulo": "Sistema automatizado de produção de vídeos para YouTube e Instagram"
+ },
+ "806506": {
+  "filtrado": "82 propostas",
+  "publicado_ms": 1797863930000,
+  "titulo": "Integração da API oficial do WhatsApp (Meta Cloud API)"
+ },
+ "806508": {
+  "filtrado": "86 propostas",
+  "publicado_ms": 1797863313000,
+  "titulo": "Integração de diversos sistemas com IA"
+ },
+ "806518": {
+  "filtrado": "122 propostas",
+  "publicado_ms": 1797865063000,
+  "titulo": "Desenvolvimento de site institucional para clínica de saúde mental"
+ },
+ "806543": {
+  "filtrado": "105 propostas",
+  "publicado_ms": 1797870055000,
+  "titulo": "Desenvolvimento de CRM personalizado para controle de clientes"
+ },
+ "806545": {
+  "filtrado": "90 propostas",
+  "publicado_ms": 1797870128000,
+  "titulo": "Automação de atendimento no WhatsApp com IA e n8n"
+ },
+ "806550": {
+  "avisou_novo": true,
+  "publicado_ms": 1797872554000,
+  "titulo": "Aplicativo Android de entregas com localização em tempo real"
+ },
+ "806552": {
+  "filtrado": "bloqueado por 'wordpress'",
+  "publicado_ms": 1797871945000,
+  "titulo": "Finalizar site de e-commerce em WordPress e WooCommerce"
+ },
+ "806579": {
+  "avisou_novo": true,
+  "publicado_ms": 1797880173000,
+  "titulo": "Instalação e configuração de sistema Node.js em VPS"
+ },
+ "806581": {
+  "filtrado": "bloqueado por 'opções binárias'",
+  "publicado_ms": 1797880220000,
+  "titulo": "Desenvolvimento de sistema para opções binárias"
  }
 }
