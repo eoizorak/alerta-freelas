@@ -1,10 +1,4 @@
 {
- "805294": {
-  "avisou_liberou": true,
-  "avisou_novo": true,
-  "publicado_ms": 1797299876000,
-  "titulo": "Desenvolvimento de monitor de odds esportivas e surebet"
- },
  "805308": {
   "filtrado": "184 propostas",
   "publicado_ms": 1797332619000,
@@ -160,7 +154,7 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "465 propostas",
+  "filtrado": "468 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
@@ -185,7 +179,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "572 propostas",
+  "filtrado": "573 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -271,7 +265,7 @@
  "805978": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "74 propostas",
+  "filtrado": "75 propostas",
   "publicado_ms": 1797551382000,
   "titulo": "Sistema de Arbitragem de Criptomoedas"
  },
@@ -366,13 +360,13 @@
  },
  "806368": {
   "avisou_novo": true,
-  "filtrado": "294 propostas",
+  "filtrado": "296 propostas",
   "publicado_ms": 1797777105000,
   "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  },
  "806384": {
   "avisou_novo": true,
-  "filtrado": "245 propostas",
+  "filtrado": "246 propostas",
   "publicado_ms": 1797790340000,
   "titulo": "Conversar como cliente com assistente de imobiliária e relatar erros"
  },
@@ -398,7 +392,7 @@
  },
  "806432": {
   "avisou_novo": true,
-  "filtrado": "351 propostas",
+  "filtrado": "353 propostas",
   "publicado_ms": 1797808481000,
   "titulo": "Script Python com Whisper para transcrever vídeos do Google Drive"
  },
@@ -424,7 +418,7 @@
   "titulo": "Sistema automatizado de produção de vídeos para YouTube e Instagram"
  },
  "806506": {
-  "filtrado": "175 propostas",
+  "filtrado": "177 propostas",
   "publicado_ms": 1797863930000,
   "titulo": "Integração da API oficial do WhatsApp (Meta Cloud API)"
  },
@@ -439,12 +433,12 @@
   "titulo": "Desenvolvimento de site institucional para clínica de saúde mental"
  },
  "806543": {
-  "filtrado": "312 propostas",
+  "filtrado": "314 propostas",
   "publicado_ms": 1797870055000,
   "titulo": "Desenvolvimento de CRM personalizado para controle de clientes"
  },
  "806545": {
-  "filtrado": "294 propostas",
+  "filtrado": "295 propostas",
   "publicado_ms": 1797870128000,
   "titulo": "Automação de atendimento no WhatsApp com IA e n8n"
  },
@@ -481,7 +475,7 @@
  },
  "806614": {
   "avisou_novo": true,
-  "filtrado": "340 propostas",
+  "filtrado": "344 propostas",
   "publicado_ms": 1797902310000,
   "titulo": "Desenvolvimento de painel administrativo e catálogo de produtos para site"
  },
@@ -508,7 +502,7 @@
   "titulo": "Desenvolver skill completa para Claude - automação de vídeos animados"
  },
  "806638": {
-  "filtrado": "203 propostas",
+  "filtrado": "204 propostas",
   "publicado_ms": 1797910173000,
   "titulo": "Automação de atendimento no Instagram com IA para loja de iPhones"
  },
@@ -528,7 +522,7 @@
   "titulo": "Configurar o plugin Amelia e corrigir erros"
  },
  "806723": {
-  "filtrado": "196 propostas",
+  "filtrado": "198 propostas",
   "publicado_ms": 1797956050000,
   "titulo": "Desenvolvimento de plataforma SaaS de inteligência comercial com IA"
  },
@@ -553,7 +547,7 @@
   "titulo": "Sistema de gerenciamento de treinamentos"
  },
  "806774": {
-  "filtrado": "426 propostas",
+  "filtrado": "437 propostas",
   "publicado_ms": 1797970494000,
   "titulo": "Site para advocacia com atendimento online"
  },
@@ -564,13 +558,13 @@
   "titulo": "Desenvolvimento Java para servidor Minecraft Cobblemon (Fabric 1.21.1)"
  },
  "806820": {
-  "filtrado": "189 propostas",
+  "filtrado": "190 propostas",
   "publicado_ms": 1797983315000,
   "titulo": "Desenvolvimento de SaaS + APIs de inteligência artificial"
  },
  "806844": {
   "avisou_novo": true,
-  "filtrado": "118 propostas",
+  "filtrado": "122 propostas",
   "publicado_ms": 1797990512000,
   "titulo": "Implantação de marketplaces: TikTok Shop, Shopee e Mercado Livre"
  },
@@ -580,7 +574,7 @@
   "titulo": "Desenvolvimento de plataforma de scouting de futebol com Python e React"
  },
  "806890": {
-  "filtrado": "144 propostas",
+  "filtrado": "147 propostas",
   "publicado_ms": 1798029739000,
   "titulo": "Criação de ferramentas de análise de dados financeiros e zootécnicos"
  },
@@ -590,7 +584,7 @@
   "titulo": "Migração de loja virtual para Shopify com uso de IA (consultoria)"
  },
  "806935": {
-  "filtrado": "223 propostas",
+  "filtrado": "229 propostas",
   "publicado_ms": 1798042335000,
   "titulo": "Estruturação e automação da gestão de consultório médico"
  },
@@ -600,7 +594,7 @@
   "titulo": "Desenvolvimento de app (FlutterFlow + Supabase)"
  },
  "806973": {
-  "filtrado": "163 propostas",
+  "filtrado": "168 propostas",
   "publicado_ms": 1798053867000,
   "titulo": "Arquitetura de agentes de IA para gestão empresarial"
  },
@@ -611,7 +605,7 @@
  },
  "806985": {
   "avisou_novo": true,
-  "filtrado": "66 propostas",
+  "filtrado": "70 propostas",
   "publicado_ms": 1798061142000,
   "titulo": "Montagem de página no Mercado Livre, Shopee e redes"
  },
@@ -621,12 +615,12 @@
   "titulo": "Novo projeto de jogo em andamento: Eco de Valhor"
  },
  "807054": {
-  "filtrado": "152 propostas",
+  "filtrado": "156 propostas",
   "publicado_ms": 1798114009000,
   "titulo": "Sistema web para controle de pedidos e estoque de pequena loja"
  },
  "807059": {
-  "filtrado": "144 propostas",
+  "filtrado": "148 propostas",
   "publicado_ms": 1798118735000,
   "titulo": "Sistema web para ordens de serviço e estoque de assistência técnica"
  },
