@@ -1,35 +1,4 @@
 {
- "805308": {
-  "filtrado": "184 propostas",
-  "publicado_ms": 1797332619000,
-  "titulo": "Análise e melhoria de sistema de gestão de cobrança (web)"
- },
- "805314": {
-  "filtrado": "194 propostas",
-  "publicado_ms": 1797332843000,
-  "titulo": "Automação de impressão de etiquetas (2 vias) com Odoo e n8n"
- },
- "805333": {
-  "filtrado": "257 propostas",
-  "publicado_ms": 1797320879000,
-  "titulo": "Finalização e configuração de site desenvolvido com Claude AI"
- },
- "805357": {
-  "avisou_novo": true,
-  "filtrado": "116 propostas",
-  "publicado_ms": 1797335613000,
-  "titulo": "Serviço de backup do WhatsApp por QR code"
- },
- "805359": {
-  "filtrado": "269 propostas",
-  "publicado_ms": 1797335658000,
-  "titulo": "Desenvolvimento de website com SEO profissional"
- },
- "805374": {
-  "filtrado": "256 propostas",
-  "publicado_ms": 1797340194000,
-  "titulo": "Construção de um blog de viagens e excursões"
- },
  "805413": {
   "filtrado": "292 propostas",
   "publicado_ms": 1797347728000,
@@ -154,12 +123,12 @@
  },
  "805788": {
   "avisou_novo": true,
-  "filtrado": "468 propostas",
+  "filtrado": "471 propostas",
   "publicado_ms": 1797479378000,
   "titulo": "Ola tenho um site e preciso que ele seja Recriado"
  },
  "805808": {
-  "filtrado": "314 propostas",
+  "filtrado": "315 propostas",
   "publicado_ms": 1797500778000,
   "titulo": "Criação de agente de IA para WhatsApp"
  },
@@ -179,7 +148,7 @@
   "titulo": "Criação de aplicativo inteligente para compra de moto elétrica"
  },
  "805852": {
-  "filtrado": "573 propostas",
+  "filtrado": "576 propostas",
   "publicado_ms": 1797518377000,
   "titulo": "Desenvolvimento de um site institucional"
  },
@@ -281,7 +250,7 @@
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "301 propostas",
+  "filtrado": "302 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -317,7 +286,7 @@
  },
  "806277": {
   "avisou_novo": true,
-  "filtrado": "219 propostas",
+  "filtrado": "221 propostas",
   "publicado_ms": 1797705056000,
   "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  },
@@ -338,7 +307,7 @@
  },
  "806316": {
   "avisou_novo": true,
-  "filtrado": "179 propostas",
+  "filtrado": "180 propostas",
   "publicado_ms": 1797730116000,
   "titulo": "Revisão e implementação de segurança em plataforma EdTech com Node.js"
  },
@@ -360,7 +329,7 @@
  },
  "806368": {
   "avisou_novo": true,
-  "filtrado": "296 propostas",
+  "filtrado": "298 propostas",
   "publicado_ms": 1797777105000,
   "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  },
@@ -392,7 +361,7 @@
  },
  "806432": {
   "avisou_novo": true,
-  "filtrado": "353 propostas",
+  "filtrado": "358 propostas",
   "publicado_ms": 1797808481000,
   "titulo": "Script Python com Whisper para transcrever vídeos do Google Drive"
  },
@@ -418,12 +387,12 @@
   "titulo": "Sistema automatizado de produção de vídeos para YouTube e Instagram"
  },
  "806506": {
-  "filtrado": "177 propostas",
+  "filtrado": "181 propostas",
   "publicado_ms": 1797863930000,
   "titulo": "Integração da API oficial do WhatsApp (Meta Cloud API)"
  },
  "806508": {
-  "filtrado": "254 propostas",
+  "filtrado": "257 propostas",
   "publicado_ms": 1797863313000,
   "titulo": "Integração de diversos sistemas com IA"
  },
@@ -433,18 +402,18 @@
   "titulo": "Desenvolvimento de site institucional para clínica de saúde mental"
  },
  "806543": {
-  "filtrado": "314 propostas",
+  "filtrado": "316 propostas",
   "publicado_ms": 1797870055000,
   "titulo": "Desenvolvimento de CRM personalizado para controle de clientes"
  },
  "806545": {
-  "filtrado": "295 propostas",
+  "filtrado": "300 propostas",
   "publicado_ms": 1797870128000,
   "titulo": "Automação de atendimento no WhatsApp com IA e n8n"
  },
  "806550": {
   "avisou_novo": true,
-  "filtrado": "133 propostas",
+  "filtrado": "138 propostas",
   "publicado_ms": 1797872554000,
   "titulo": "Aplicativo Android de entregas com localização em tempo real"
  },
@@ -475,7 +444,7 @@
  },
  "806614": {
   "avisou_novo": true,
-  "filtrado": "344 propostas",
+  "filtrado": "349 propostas",
   "publicado_ms": 1797902310000,
   "titulo": "Desenvolvimento de painel administrativo e catálogo de produtos para site"
  },
@@ -502,7 +471,7 @@
   "titulo": "Desenvolver skill completa para Claude - automação de vídeos animados"
  },
  "806638": {
-  "filtrado": "204 propostas",
+  "filtrado": "207 propostas",
   "publicado_ms": 1797910173000,
   "titulo": "Automação de atendimento no Instagram com IA para loja de iPhones"
  },
@@ -522,7 +491,7 @@
   "titulo": "Configurar o plugin Amelia e corrigir erros"
  },
  "806723": {
-  "filtrado": "198 propostas",
+  "filtrado": "204 propostas",
   "publicado_ms": 1797956050000,
   "titulo": "Desenvolvimento de plataforma SaaS de inteligência comercial com IA"
  },
@@ -547,7 +516,7 @@
   "titulo": "Sistema de gerenciamento de treinamentos"
  },
  "806774": {
-  "filtrado": "437 propostas",
+  "filtrado": "449 propostas",
   "publicado_ms": 1797970494000,
   "titulo": "Site para advocacia com atendimento online"
  },
@@ -558,13 +527,13 @@
   "titulo": "Desenvolvimento Java para servidor Minecraft Cobblemon (Fabric 1.21.1)"
  },
  "806820": {
-  "filtrado": "190 propostas",
+  "filtrado": "199 propostas",
   "publicado_ms": 1797983315000,
   "titulo": "Desenvolvimento de SaaS + APIs de inteligência artificial"
  },
  "806844": {
   "avisou_novo": true,
-  "filtrado": "122 propostas",
+  "filtrado": "123 propostas",
   "publicado_ms": 1797990512000,
   "titulo": "Implantação de marketplaces: TikTok Shop, Shopee e Mercado Livre"
  },
@@ -574,7 +543,7 @@
   "titulo": "Desenvolvimento de plataforma de scouting de futebol com Python e React"
  },
  "806890": {
-  "filtrado": "147 propostas",
+  "filtrado": "155 propostas",
   "publicado_ms": 1798029739000,
   "titulo": "Criação de ferramentas de análise de dados financeiros e zootécnicos"
  },
@@ -584,7 +553,7 @@
   "titulo": "Migração de loja virtual para Shopify com uso de IA (consultoria)"
  },
  "806935": {
-  "filtrado": "229 propostas",
+  "filtrado": "245 propostas",
   "publicado_ms": 1798042335000,
   "titulo": "Estruturação e automação da gestão de consultório médico"
  },
@@ -594,7 +563,7 @@
   "titulo": "Desenvolvimento de app (FlutterFlow + Supabase)"
  },
  "806973": {
-  "filtrado": "168 propostas",
+  "filtrado": "180 propostas",
   "publicado_ms": 1798053867000,
   "titulo": "Arquitetura de agentes de IA para gestão empresarial"
  },
@@ -605,7 +574,7 @@
  },
  "806985": {
   "avisou_novo": true,
-  "filtrado": "70 propostas",
+  "filtrado": "74 propostas",
   "publicado_ms": 1798061142000,
   "titulo": "Montagem de página no Mercado Livre, Shopee e redes"
  },
@@ -615,12 +584,12 @@
   "titulo": "Novo projeto de jogo em andamento: Eco de Valhor"
  },
  "807054": {
-  "filtrado": "156 propostas",
+  "filtrado": "256 propostas",
   "publicado_ms": 1798114009000,
   "titulo": "Sistema web para controle de pedidos e estoque de pequena loja"
  },
  "807059": {
-  "filtrado": "148 propostas",
+  "filtrado": "211 propostas",
   "publicado_ms": 1798118735000,
   "titulo": "Sistema web para ordens de serviço e estoque de assistência técnica"
  },
