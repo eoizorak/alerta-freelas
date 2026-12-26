@@ -1,44 +1,4 @@
 {
- "805581": {
-  "filtrado": "91 propostas",
-  "publicado_ms": 1797420323000,
-  "titulo": "Automatizar o resgate da variável token após o login"
- },
- "805603": {
-  "filtrado": "190 propostas",
-  "publicado_ms": 1797420936000,
-  "titulo": "Desenvolvimento de SaaS de criação de sites com IA e prospecção de leads"
- },
- "805605": {
-  "avisou_liberou": true,
-  "avisou_novo": true,
-  "filtrado": "74 propostas",
-  "publicado_ms": 1797422100000,
-  "titulo": "Suporte para configuração ONU GPON TPLink XZ000-G7"
- },
- "805613": {
-  "avisou_liberou": true,
-  "avisou_novo": true,
-  "filtrado": "84 propostas",
-  "publicado_ms": 1797425837000,
-  "titulo": "Consultoria em segurança cibernética, infraestrutura cloud e streaming"
- },
- "805627": {
-  "avisou_novo": true,
-  "filtrado": "231 propostas",
-  "publicado_ms": 1797429526000,
-  "titulo": "Desenvolvimento de plataforma web personalizada com painel administrativo"
- },
- "805639": {
-  "filtrado": "196 propostas",
-  "publicado_ms": 1797432609000,
-  "titulo": "Desenvolvimento full stack de plataforma digital de pagamentos e carteira"
- },
- "805655": {
-  "filtrado": "bloqueado por 'wordpress'",
-  "publicado_ms": 1797435487000,
-  "titulo": "Automação WhatsApp e WordPress: viabilidade KML/KMZ, OpenAI e Sheets"
- },
  "805722": {
   "filtrado": "66 propostas",
   "publicado_ms": 1797449753000,
@@ -129,7 +89,7 @@
   "titulo": "Manutenção de site, uso de IA e WordPress"
  },
  "805947": {
-  "filtrado": "174 propostas",
+  "filtrado": "177 propostas",
   "publicado_ms": 1797541004000,
   "titulo": "Sistema de postagens automáticas"
  },
@@ -145,7 +105,7 @@
  },
  "805963": {
   "avisou_novo": true,
-  "filtrado": "132 propostas",
+  "filtrado": "136 propostas",
   "publicado_ms": 1797546539000,
   "titulo": "Sistema automático de clipagem de lives"
  },
@@ -190,7 +150,7 @@
   "titulo": "Criação e configuração de blog na HostGator"
  },
  "806018": {
-  "filtrado": "311 propostas",
+  "filtrado": "313 propostas",
   "publicado_ms": 1797592447000,
   "titulo": "Projeto em 6 etapas: evoluir CRM com WhatsApp API, Google ADS e IA"
  },
@@ -205,7 +165,7 @@
   "titulo": "Desenvolvedor Unity 3D (C#) para Protótipo de Jogo Puzzle Mobile"
  },
  "806085": {
-  "filtrado": "279 propostas",
+  "filtrado": "280 propostas",
   "publicado_ms": 1797608018000,
   "titulo": "Desenvolvimento de MVP SaaS de relacionamento para casais com IA"
  },
@@ -226,7 +186,7 @@
  },
  "806277": {
   "avisou_novo": true,
-  "filtrado": "224 propostas",
+  "filtrado": "227 propostas",
   "publicado_ms": 1797705056000,
   "titulo": "Configuração Inicial de Portal de Notícias e Publicidade Legal (CMS Lenium)"
  },
@@ -247,7 +207,7 @@
  },
  "806316": {
   "avisou_novo": true,
-  "filtrado": "189 propostas",
+  "filtrado": "190 propostas",
   "publicado_ms": 1797730116000,
   "titulo": "Revisão e implementação de segurança em plataforma EdTech com Node.js"
  },
@@ -269,13 +229,13 @@
  },
  "806368": {
   "avisou_novo": true,
-  "filtrado": "307 propostas",
+  "filtrado": "310 propostas",
   "publicado_ms": 1797777105000,
   "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  },
  "806384": {
   "avisou_novo": true,
-  "filtrado": "253 propostas",
+  "filtrado": "256 propostas",
   "publicado_ms": 1797790340000,
   "titulo": "Conversar como cliente com assistente de imobiliária e relatar erros"
  },
@@ -301,7 +261,7 @@
  },
  "806432": {
   "avisou_novo": true,
-  "filtrado": "378 propostas",
+  "filtrado": "387 propostas",
   "publicado_ms": 1797808481000,
   "titulo": "Script Python com Whisper para transcrever vídeos do Google Drive"
  },
@@ -327,12 +287,12 @@
   "titulo": "Sistema automatizado de produção de vídeos para YouTube e Instagram"
  },
  "806506": {
-  "filtrado": "192 propostas",
+  "filtrado": "194 propostas",
   "publicado_ms": 1797863930000,
   "titulo": "Integração da API oficial do WhatsApp (Meta Cloud API)"
  },
  "806508": {
-  "filtrado": "270 propostas",
+  "filtrado": "275 propostas",
   "publicado_ms": 1797863313000,
   "titulo": "Integração de diversos sistemas com IA"
  },
@@ -342,12 +302,12 @@
   "titulo": "Desenvolvimento de site institucional para clínica de saúde mental"
  },
  "806543": {
-  "filtrado": "338 propostas",
+  "filtrado": "345 propostas",
   "publicado_ms": 1797870055000,
   "titulo": "Desenvolvimento de CRM personalizado para controle de clientes"
  },
  "806545": {
-  "filtrado": "318 propostas",
+  "filtrado": "321 propostas",
   "publicado_ms": 1797870128000,
   "titulo": "Automação de atendimento no WhatsApp com IA e n8n"
  },
@@ -384,7 +344,7 @@
  },
  "806614": {
   "avisou_novo": true,
-  "filtrado": "371 propostas",
+  "filtrado": "380 propostas",
   "publicado_ms": 1797902310000,
   "titulo": "Desenvolvimento de painel administrativo e catálogo de produtos para site"
  },
@@ -411,7 +371,7 @@
   "titulo": "Desenvolver skill completa para Claude - automação de vídeos animados"
  },
  "806638": {
-  "filtrado": "215 propostas",
+  "filtrado": "217 propostas",
   "publicado_ms": 1797910173000,
   "titulo": "Automação de atendimento no Instagram com IA para loja de iPhones"
  },
@@ -431,7 +391,7 @@
   "titulo": "Configurar o plugin Amelia e corrigir erros"
  },
  "806723": {
-  "filtrado": "218 propostas",
+  "filtrado": "226 propostas",
   "publicado_ms": 1797956050000,
   "titulo": "Desenvolvimento de plataforma SaaS de inteligência comercial com IA"
  },
@@ -456,7 +416,7 @@
   "titulo": "Sistema de gerenciamento de treinamentos"
  },
  "806774": {
-  "filtrado": "505 propostas",
+  "filtrado": "520 propostas",
   "publicado_ms": 1797970494000,
   "titulo": "Site para advocacia com atendimento online"
  },
@@ -467,7 +427,7 @@
   "titulo": "Desenvolvimento Java para servidor Minecraft Cobblemon (Fabric 1.21.1)"
  },
  "806820": {
-  "filtrado": "220 propostas",
+  "filtrado": "225 propostas",
   "publicado_ms": 1797983315000,
   "titulo": "Desenvolvimento de SaaS + APIs de inteligência artificial"
  },
@@ -483,7 +443,7 @@
   "titulo": "Desenvolvimento de plataforma de scouting de futebol com Python e React"
  },
  "806890": {
-  "filtrado": "177 propostas",
+  "filtrado": "184 propostas",
   "publicado_ms": 1798029739000,
   "titulo": "Criação de ferramentas de análise de dados financeiros e zootécnicos"
  },
@@ -493,7 +453,7 @@
   "titulo": "Migração de loja virtual para Shopify com uso de IA (consultoria)"
  },
  "806935": {
-  "filtrado": "287 propostas",
+  "filtrado": "305 propostas",
   "publicado_ms": 1798042335000,
   "titulo": "Estruturação e automação da gestão de consultório médico"
  },
@@ -503,7 +463,7 @@
   "titulo": "Desenvolvimento de app (FlutterFlow + Supabase)"
  },
  "806973": {
-  "filtrado": "209 propostas",
+  "filtrado": "220 propostas",
   "publicado_ms": 1798053867000,
   "titulo": "Arquitetura de agentes de IA para gestão empresarial"
  },
@@ -514,7 +474,7 @@
  },
  "806985": {
   "avisou_novo": true,
-  "filtrado": "91 propostas",
+  "filtrado": "97 propostas",
   "publicado_ms": 1798061142000,
   "titulo": "Montagem de página no Mercado Livre, Shopee e redes"
  },
@@ -524,12 +484,12 @@
   "titulo": "Novo projeto de jogo em andamento: Eco de Valhor"
  },
  "807054": {
-  "filtrado": "368 propostas",
+  "filtrado": "403 propostas",
   "publicado_ms": 1798114009000,
   "titulo": "Sistema web para controle de pedidos e estoque de pequena loja"
  },
  "807059": {
-  "filtrado": "323 propostas",
+  "filtrado": "359 propostas",
   "publicado_ms": 1798118735000,
   "titulo": "Sistema web para ordens de serviço e estoque de assistência técnica"
  },
@@ -554,7 +514,7 @@
   "titulo": "Desenvolvimento de Web App de Fantasy Game de Futebol"
  },
  "807172": {
-  "filtrado": "83 propostas",
+  "filtrado": "94 propostas",
   "publicado_ms": 1798230345000,
   "titulo": "Desenvolvimento de assistente pessoal e comercial com inteligência artificial"
  },
@@ -565,6 +525,7 @@
  },
  "807178": {
   "avisou_novo": true,
+  "filtrado": "67 propostas",
   "publicado_ms": 1798246037000,
   "titulo": "Blog de viagens completo em PHP"
  },
@@ -572,5 +533,25 @@
   "avisou_novo": true,
   "publicado_ms": 1798253149000,
   "titulo": "Agente comercial no Claude para venda de cursos"
+ },
+ "807241": {
+  "filtrado": "69 propostas",
+  "publicado_ms": 1798289788000,
+  "titulo": "Implementação de sistema de gestão empresarial com IA e Claude"
+ },
+ "807258": {
+  "filtrado": "104 propostas",
+  "publicado_ms": 1798301211000,
+  "titulo": "Site para consultoria online de bodybuilding"
+ },
+ "807267": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1798302543000,
+  "titulo": "AutoFarm Lineage2 interlud leitor de tela"
+ },
+ "807272": {
+  "avisou_novo": true,
+  "publicado_ms": 1798303973000,
+  "titulo": "Site profissional e lading page"
  }
 }
