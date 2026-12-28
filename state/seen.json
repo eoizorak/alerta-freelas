@@ -1,39 +1,4 @@
 {
- "805963": {
-  "avisou_novo": true,
-  "filtrado": "138 propostas",
-  "publicado_ms": 1797546539000,
-  "titulo": "Sistema automático de clipagem de lives"
- },
- "805964": {
-  "filtrado": "bloqueado por 'flutter'",
-  "publicado_ms": 1797547109000,
-  "titulo": "Desenvolvimento de aplicativo móvel para integração com os óculos Even G2"
- },
- "805968": {
-  "avisou_novo": true,
-  "filtrado": "155 propostas",
-  "publicado_ms": 1797548355000,
-  "titulo": "Seletor interno de obras e capítulos no cadastro de anúncios"
- },
- "805969": {
-  "avisou_novo": true,
-  "filtrado": "587 propostas",
-  "publicado_ms": 1797548687000,
-  "titulo": "Criação de site para uma construtora de pequeno porte"
- },
- "805974": {
-  "filtrado": "202 propostas",
-  "publicado_ms": 1797550844000,
-  "titulo": "Revisão de código Python e suporte técnico em sistema IoT"
- },
- "805978": {
-  "avisou_liberou": true,
-  "avisou_novo": true,
-  "filtrado": "75 propostas",
-  "publicado_ms": 1797551382000,
-  "titulo": "Sistema de Arbitragem de Criptomoedas"
- },
  "805998": {
   "filtrado": "191 propostas",
   "publicado_ms": 1797561540000,
@@ -103,7 +68,7 @@
  },
  "806316": {
   "avisou_novo": true,
-  "filtrado": "196 propostas",
+  "filtrado": "199 propostas",
   "publicado_ms": 1797730116000,
   "titulo": "Revisão e implementação de segurança em plataforma EdTech com Node.js"
  },
@@ -125,7 +90,7 @@
  },
  "806368": {
   "avisou_novo": true,
-  "filtrado": "323 propostas",
+  "filtrado": "324 propostas",
   "publicado_ms": 1797777105000,
   "titulo": "Configuração de página, cardápio e imagens para delivery de açaí"
  },
@@ -183,12 +148,12 @@
   "titulo": "Sistema automatizado de produção de vídeos para YouTube e Instagram"
  },
  "806506": {
-  "filtrado": "205 propostas",
+  "filtrado": "207 propostas",
   "publicado_ms": 1797863930000,
   "titulo": "Integração da API oficial do WhatsApp (Meta Cloud API)"
  },
  "806508": {
-  "filtrado": "291 propostas",
+  "filtrado": "293 propostas",
   "publicado_ms": 1797863313000,
   "titulo": "Integração de diversos sistemas com IA"
  },
@@ -198,12 +163,12 @@
   "titulo": "Desenvolvimento de site institucional para clínica de saúde mental"
  },
  "806543": {
-  "filtrado": "368 propostas",
+  "filtrado": "371 propostas",
   "publicado_ms": 1797870055000,
   "titulo": "Desenvolvimento de CRM personalizado para controle de clientes"
  },
  "806545": {
-  "filtrado": "341 propostas",
+  "filtrado": "344 propostas",
   "publicado_ms": 1797870128000,
   "titulo": "Automação de atendimento no WhatsApp com IA e n8n"
  },
@@ -240,7 +205,7 @@
  },
  "806614": {
   "avisou_novo": true,
-  "filtrado": "410 propostas",
+  "filtrado": "414 propostas",
   "publicado_ms": 1797902310000,
   "titulo": "Desenvolvimento de painel administrativo e catálogo de produtos para site"
  },
@@ -267,7 +232,7 @@
   "titulo": "Desenvolver skill completa para Claude - automação de vídeos animados"
  },
  "806638": {
-  "filtrado": "238 propostas",
+  "filtrado": "243 propostas",
   "publicado_ms": 1797910173000,
   "titulo": "Automação de atendimento no Instagram com IA para loja de iPhones"
  },
@@ -287,7 +252,7 @@
   "titulo": "Configurar o plugin Amelia e corrigir erros"
  },
  "806723": {
-  "filtrado": "239 propostas",
+  "filtrado": "241 propostas",
   "publicado_ms": 1797956050000,
   "titulo": "Desenvolvimento de plataforma SaaS de inteligência comercial com IA"
  },
@@ -312,7 +277,7 @@
   "titulo": "Sistema de gerenciamento de treinamentos"
  },
  "806774": {
-  "filtrado": "578 propostas",
+  "filtrado": "587 propostas",
   "publicado_ms": 1797970494000,
   "titulo": "Site para advocacia com atendimento online"
  },
@@ -323,7 +288,7 @@
   "titulo": "Desenvolvimento Java para servidor Minecraft Cobblemon (Fabric 1.21.1)"
  },
  "806820": {
-  "filtrado": "251 propostas",
+  "filtrado": "256 propostas",
   "publicado_ms": 1797983315000,
   "titulo": "Desenvolvimento de SaaS + APIs de inteligência artificial"
  },
@@ -339,7 +304,7 @@
   "titulo": "Desenvolvimento de plataforma de scouting de futebol com Python e React"
  },
  "806890": {
-  "filtrado": "203 propostas",
+  "filtrado": "207 propostas",
   "publicado_ms": 1798029739000,
   "titulo": "Criação de ferramentas de análise de dados financeiros e zootécnicos"
  },
@@ -349,7 +314,7 @@
   "titulo": "Migração de loja virtual para Shopify com uso de IA (consultoria)"
  },
  "806935": {
-  "filtrado": "346 propostas",
+  "filtrado": "355 propostas",
   "publicado_ms": 1798042335000,
   "titulo": "Estruturação e automação da gestão de consultório médico"
  },
@@ -359,7 +324,7 @@
   "titulo": "Desenvolvimento de app (FlutterFlow + Supabase)"
  },
  "806973": {
-  "filtrado": "244 propostas",
+  "filtrado": "250 propostas",
   "publicado_ms": 1798053867000,
   "titulo": "Arquitetura de agentes de IA para gestão empresarial"
  },
@@ -370,7 +335,7 @@
  },
  "806985": {
   "avisou_novo": true,
-  "filtrado": "115 propostas",
+  "filtrado": "117 propostas",
   "publicado_ms": 1798061142000,
   "titulo": "Montagem de página no Mercado Livre, Shopee e redes"
  },
@@ -385,7 +350,7 @@
   "titulo": "Sistema web para controle de pedidos e estoque de pequena loja"
  },
  "807059": {
-  "filtrado": "440 propostas",
+  "filtrado": "454 propostas",
   "publicado_ms": 1798118735000,
   "titulo": "Sistema web para ordens de serviço e estoque de assistência técnica"
  },
@@ -402,7 +367,7 @@
  "807157": {
   "avisou_liberou": true,
   "avisou_novo": true,
-  "filtrado": "63 propostas",
+  "filtrado": "65 propostas",
   "publicado_ms": 1798230819000,
   "titulo": "OpenCode completo: configuração de agentes e modelos de IA"
  },
@@ -412,19 +377,19 @@
   "titulo": "Desenvolvimento de Web App de Fantasy Game de Futebol"
  },
  "807172": {
-  "filtrado": "209 propostas",
+  "filtrado": "217 propostas",
   "publicado_ms": 1798230345000,
   "titulo": "Desenvolvimento de assistente pessoal e comercial com inteligência artificial"
  },
  "807176": {
   "avisou_novo": true,
-  "filtrado": "107 propostas",
+  "filtrado": "108 propostas",
   "publicado_ms": 1798239493000,
   "titulo": "Avatar falante com meu rosto e voz para série de histórias no Instagram"
  },
  "807178": {
   "avisou_novo": true,
-  "filtrado": "124 propostas",
+  "filtrado": "129 propostas",
   "publicado_ms": 1798246037000,
   "titulo": "Blog de viagens completo em PHP"
  },
@@ -434,12 +399,12 @@
   "titulo": "Agente comercial no Claude para venda de cursos"
  },
  "807241": {
-  "filtrado": "213 propostas",
+  "filtrado": "226 propostas",
   "publicado_ms": 1798289788000,
   "titulo": "Implementação de sistema de gestão empresarial com IA e Claude"
  },
  "807258": {
-  "filtrado": "311 propostas",
+  "filtrado": "323 propostas",
   "publicado_ms": 1798301211000,
   "titulo": "Site para consultoria online de bodybuilding"
  },
@@ -455,7 +420,7 @@
  },
  "807290": {
   "avisou_novo": true,
-  "filtrado": "91 propostas",
+  "filtrado": "106 propostas",
   "publicado_ms": 1798310418000,
   "titulo": "Instalação e configuração de sistema em VPS"
  },
@@ -470,7 +435,7 @@
   "titulo": "Sistema de arbitragem Polymarket x Kalshi"
  },
  "807300": {
-  "filtrado": "171 propostas",
+  "filtrado": "200 propostas",
   "publicado_ms": 1798314400000,
   "titulo": "Automação para preenchimento de formulário no portal Fundacred"
  },
@@ -481,7 +446,7 @@
  },
  "807343": {
   "avisou_novo": true,
-  "filtrado": "91 propostas",
+  "filtrado": "111 propostas",
   "publicado_ms": 1798336515000,
   "titulo": "Desenvolvimento de PWA para personal trainers - protótipo e escopo prontos"
  },
@@ -502,23 +467,24 @@
  },
  "807378": {
   "avisou_novo": true,
-  "filtrado": "67 propostas",
+  "filtrado": "75 propostas",
   "publicado_ms": 1798379491000,
   "titulo": "Web app educativo de jogos do SAEB para o 9º ano, com áudio e ranking"
  },
  "807397": {
   "avisou_novo": true,
-  "filtrado": "75 propostas",
+  "filtrado": "83 propostas",
   "publicado_ms": 1798388119000,
   "titulo": "Desenvolvimento de agente operacional de IA por voz"
  },
  "807415": {
   "avisou_novo": true,
+  "filtrado": "62 propostas",
   "publicado_ms": 1798394685000,
   "titulo": "Desenvolvimento de aplicativo, conversão e programa de afiliados"
  },
  "807416": {
-  "filtrado": "92 propostas",
+  "filtrado": "109 propostas",
   "publicado_ms": 1798395119000,
   "titulo": "Publicar sistema Next.js na Vercel Pro"
  },
@@ -531,5 +497,15 @@
   "avisou_novo": true,
   "publicado_ms": 1798408568000,
   "titulo": "Desenvolvimento de plataforma de gestão psicológica com inteligência artifi"
+ },
+ "807481": {
+  "avisou_novo": true,
+  "publicado_ms": 1798420647000,
+  "titulo": "Desenvolvimento de diretório web de psicólogos em Minas Gerais"
+ },
+ "807483": {
+  "filtrado": "sem palavra-chave",
+  "publicado_ms": 1798421470000,
+  "titulo": "Desenvolvimento de jogo de slots 5/3"
  }
 }
